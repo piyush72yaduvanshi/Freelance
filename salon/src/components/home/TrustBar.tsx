@@ -13,7 +13,7 @@ export const TrustBar: React.FC = () => {
   return (
     <section className="bg-noir-900 border-y border-gold-500/20 py-12 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Stats Grid */}
+
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 pb-10 border-b border-noir-800">
           {BUSINESS_CONFIG.stats.map((stat, idx) => (
             <div key={stat.label} className="text-center sm:text-left flex flex-col sm:flex-row items-center gap-4">
@@ -32,7 +32,6 @@ export const TrustBar: React.FC = () => {
           ))}
         </div>
 
-        {/* Product Brands Strip */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-2">
             <span className="text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold">

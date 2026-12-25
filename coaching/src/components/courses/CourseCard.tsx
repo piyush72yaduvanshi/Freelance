@@ -14,8 +14,7 @@ export const CourseCard: React.FC<CourseCardProps> = ({ course, compact = false 
 
   return (
     <div className="bg-white rounded-2xl border border-slate-200 shadow-card hover:shadow-card-hover transition-all duration-300 flex flex-col justify-between overflow-hidden group">
-      
-      {/* Card Header & Badges */}
+
       <div className="p-5 sm:p-6 pb-4">
         <div className="flex items-center justify-between gap-2 mb-3">
           <span className="inline-flex items-center px-2.5 py-1 rounded-md text-[11px] font-extrabold uppercase tracking-wider bg-blue-50 text-brand-primary border border-blue-200">
@@ -37,7 +36,6 @@ export const CourseCard: React.FC<CourseCardProps> = ({ course, compact = false 
           {course.tagline}
         </p>
 
-        {/* Timing & Mode Pills */}
         <div className="mt-4 pt-4 border-t border-slate-100 grid grid-cols-1 gap-2 text-xs text-slate-700">
           <div className="flex items-center gap-2">
             <Clock className="w-4 h-4 text-brand-primary shrink-0" />
@@ -58,7 +56,6 @@ export const CourseCard: React.FC<CourseCardProps> = ({ course, compact = false 
           </div>
         </div>
 
-        {/* Key Features List */}
         {!compact && (
           <div className="mt-4 pt-3 border-t border-slate-100">
             <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">
@@ -76,7 +73,6 @@ export const CourseCard: React.FC<CourseCardProps> = ({ course, compact = false 
         )}
       </div>
 
-      {/* Card Footer: Fee & Action Buttons */}
       <div className="p-5 sm:p-6 pt-3 bg-slate-50 border-t border-slate-100 flex flex-col gap-3">
         <div className="flex items-center justify-between text-xs">
           <div>

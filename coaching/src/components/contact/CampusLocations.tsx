@@ -7,7 +7,7 @@ export const CampusLocations: React.FC = () => {
   return (
     <div className="space-y-6">
       {ACADEMY_CONFIG.branches.map((branch, idx) => (
-        <div 
+        <div
           key={branch.id}
           className="bg-white rounded-2xl border border-slate-200 shadow-card p-6 sm:p-7 hover:border-brand-primary/40 transition-all duration-300 relative overflow-hidden"
         >
@@ -41,7 +41,6 @@ export const CampusLocations: React.FC = () => {
             </div>
           </div>
 
-          {/* Facilities Badges */}
           <div className="mt-4 pt-3 border-t border-slate-100">
             <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-2">Campus Facilities:</p>
             <div className="flex flex-wrap gap-1.5">
@@ -53,7 +52,6 @@ export const CampusLocations: React.FC = () => {
             </div>
           </div>
 
-          {/* Actions */}
           <div className="mt-5 grid grid-cols-2 gap-2.5">
             <a
               href={`https://maps.google.com/?q=${branch.mapEmbedQuery}`}

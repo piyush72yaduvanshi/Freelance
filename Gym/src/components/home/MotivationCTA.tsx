@@ -8,7 +8,7 @@ interface MotivationCTAProps {
 export const MotivationCTA: React.FC<MotivationCTAProps> = ({ onOpenTrialModal }) => {
   return (
     <section className="py-20 bg-gradient-to-b from-iron-950 to-iron-900 border-t border-iron-800 relative overflow-hidden">
-      {/* Background Graphic elements */}
+
       <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute -top-24 -left-24 w-96 h-96 bg-crimson-600/10 rounded-full blur-3xl pointer-events-none" />
 

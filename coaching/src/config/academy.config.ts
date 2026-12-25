@@ -5,8 +5,7 @@ export const ACADEMY_CONFIG = {
   taglineHindi: "सफलता का एक ही संकल्प - सही दिशा, सही तैयारी",
   establishedYear: 2012,
   city: "Jhansi, Uttar Pradesh",
-  
-  // Real Jhansi prominent locations, fictional contact numbers for demo safety
+
   branches: [
     {
       id: "main-campus",

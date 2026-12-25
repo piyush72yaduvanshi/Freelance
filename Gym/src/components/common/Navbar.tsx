@@ -25,7 +25,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenTrialModal }) => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Close mobile drawer on route change
   useEffect(() => {
     setIsOpen(false);
   }, [location]);
@@ -50,7 +49,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenTrialModal }) => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
-          {/* Brand Logo */}
+
           <Link to="/" className="flex items-center gap-3 group">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-iron-800 to-iron-900 border border-gold-500/50 flex items-center justify-center shadow-lg group-hover:border-gold-400 group-hover:shadow-gold-500/20 transition-all">
               <Dumbbell className="w-5 h-5 text-gold-400 -rotate-45 group-hover:rotate-0 transition-transform duration-300" />
@@ -70,7 +69,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenTrialModal }) => {
             </div>
           </Link>
 
-          {/* Desktop Nav Links */}
           <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
             {navLinks.map((link) => (
               <NavLink
@@ -96,7 +94,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenTrialModal }) => {
             ))}
           </nav>
 
-          {/* Right Action Buttons */}
           <div className="hidden sm:flex items-center gap-3">
             <a
               href={getPhoneUrl()}
@@ -116,7 +113,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenTrialModal }) => {
             </button>
           </div>
 
-          {/* Mobile Menu Trigger */}
           <div className="flex items-center gap-2 lg:hidden">
             <button
               onClick={onOpenTrialModal}
@@ -136,7 +132,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenTrialModal }) => {
         </div>
       </div>
 
-      {/* Mobile Nav Drawer */}
       {isOpen && (
         <div className="lg:hidden fixed inset-x-0 top-[61px] bg-iron-950/98 border-b border-iron-800 backdrop-blur-xl shadow-2xl transition-all duration-300 z-50">
           <div className="px-4 pt-3 pb-6 space-y-1 max-h-[80vh] overflow-y-auto">

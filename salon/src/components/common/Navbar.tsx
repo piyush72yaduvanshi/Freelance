@@ -39,7 +39,7 @@ export const Navbar: React.FC = () => {
 
   return (
     <>
-      {/* Top Utility Bar */}
+
       <div className="hidden lg:block bg-noir-900 border-b border-noir-800 text-[11px] text-ivory-300 py-1.5 px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-6">
@@ -75,7 +75,6 @@ export const Navbar: React.FC = () => {
         </div>
       </div>
 
-      {/* Main Luxury Navigation Bar */}
       <header
         className={`sticky top-0 z-40 w-full transition-all duration-300 ${
           isScrolled
@@ -84,7 +83,7 @@ export const Navbar: React.FC = () => {
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-          {/* Brand Logo */}
+
           <Link to="/" className="flex flex-col group">
             <div className="flex items-center gap-2">
               <span className="text-gold-400 text-lg sm:text-xl transform group-hover:rotate-45 transition-transform duration-500">✦</span>
@@ -100,7 +99,6 @@ export const Navbar: React.FC = () => {
             </span>
           </Link>
 
-          {/* Desktop Nav Links */}
           <nav className="hidden xl:flex items-center gap-7">
             {navLinks.map((link) => {
               const isActive = location.pathname === link.path;
@@ -123,7 +121,6 @@ export const Navbar: React.FC = () => {
             })}
           </nav>
 
-          {/* Right Action CTAs */}
           <div className="hidden sm:flex items-center gap-3">
             <a
               href={getPhoneLink()}
@@ -144,7 +141,6 @@ export const Navbar: React.FC = () => {
             </Button>
           </div>
 
-          {/* Mobile Menu Toggle */}
           <div className="flex items-center gap-2 xl:hidden">
             <button
               onClick={() => openBooking()}
@@ -164,7 +160,6 @@ export const Navbar: React.FC = () => {
         </div>
       </header>
 
-      {/* Mobile Drawer */}
       <MobileMenu
         isOpen={isMobileMenuOpen}
         onClose={() => setIsMobileMenuOpen(false)}

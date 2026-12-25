@@ -14,7 +14,7 @@ export const TreatmentsPage: React.FC = () => {
 
   return (
     <div className="space-y-20 sm:space-y-28 pb-16">
-      {/* Page Hero */}
+
       <section className="bg-gradient-to-br from-brand-50 via-white to-sky-50 pt-10 sm:pt-16 pb-12 sm:pb-16 border-b border-slate-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-50 border border-brand-200 text-brand-800">
@@ -39,7 +39,6 @@ export const TreatmentsPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Full Treatment Details */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         {TREATMENTS.map((treatment, idx) => (
           <article
@@ -48,7 +47,7 @@ export const TreatmentsPage: React.FC = () => {
             className="scroll-mt-32 bg-white border border-slate-200/80 rounded-3xl shadow-soft overflow-hidden"
           >
             <div className={`grid grid-cols-1 lg:grid-cols-12 gap-0 ${idx % 2 === 1 ? 'lg:[direction:rtl]' : ''}`}>
-              {/* Image */}
+
               <div className="lg:col-span-5 relative aspect-[16/10] lg:aspect-auto bg-slate-100 overflow-hidden">
                 <img
                   src={treatment.image}
@@ -63,7 +62,6 @@ export const TreatmentsPage: React.FC = () => {
                 )}
               </div>
 
-              {/* Content */}
               <div className={`lg:col-span-7 p-6 sm:p-8 lg:p-10 space-y-5 ${idx % 2 === 1 ? 'lg:[direction:ltr]' : ''}`}>
                 <div className="space-y-2">
                   <div className="flex flex-wrap items-center gap-3">
@@ -85,7 +83,6 @@ export const TreatmentsPage: React.FC = () => {
                   {treatment.fullDescription}
                 </p>
 
-                {/* Benefits */}
                 <div className="space-y-2">
                   <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500">
                     Key Benefits
@@ -100,7 +97,6 @@ export const TreatmentsPage: React.FC = () => {
                   </ul>
                 </div>
 
-                {/* Procedure Steps */}
                 <div className="space-y-2">
                   <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500">
                     Treatment Process
@@ -117,7 +113,6 @@ export const TreatmentsPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Duration & Recovery */}
                 <div className="flex flex-wrap gap-4 pt-2 text-xs text-slate-600">
                   <div className="flex items-center gap-1.5 bg-sky-50 border border-sky-200 px-3 py-1.5 rounded-lg">
                     <Clock className="w-3.5 h-3.5 text-sky-600" />
@@ -129,7 +124,6 @@ export const TreatmentsPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Book CTA */}
                 <div className="pt-3 border-t border-slate-100 flex items-center gap-4">
                   <button
                     onClick={() => openBookingModal({ treatmentId: treatment.id })}

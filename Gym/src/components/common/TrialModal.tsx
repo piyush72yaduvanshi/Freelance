@@ -50,7 +50,7 @@ export const TrialModal: React.FC<TrialModalProps> = ({
     }
 
     setErrors({});
-    // Generate unique fictional demo pass code
+
     const randomCode = `IDF-JHS-${Math.floor(10000 + Math.random() * 90000)}`;
     setPassCode(randomCode);
     setStep('success');
@@ -76,7 +76,7 @@ export const TrialModal: React.FC<TrialModalProps> = ({
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-black/80 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 animate-fadeIn">
       <div className="relative w-full max-w-xl bg-iron-900 border border-iron-750 rounded-2xl shadow-2xl overflow-hidden text-slate-100">
-        {/* Top Header Banner */}
+
         <div className="bg-gradient-to-r from-iron-950 via-iron-900 to-iron-950 border-b border-iron-800 p-5 sm:p-6 flex items-start justify-between">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-gold-500/20 border border-gold-500/40 flex items-center justify-center shrink-0">
@@ -106,11 +106,10 @@ export const TrialModal: React.FC<TrialModalProps> = ({
           </button>
         </div>
 
-        {/* Modal Content */}
         <div className="p-5 sm:p-6 max-h-[75vh] overflow-y-auto">
           {step === 'form' ? (
             <form onSubmit={handleSubmit} className="space-y-4">
-              {/* Full Name */}
+
               <div>
                 <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">
                   Full Name <span className="text-crimson-500">*</span>
@@ -129,7 +128,6 @@ export const TrialModal: React.FC<TrialModalProps> = ({
                 )}
               </div>
 
-              {/* Phone & Email Grid */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">
@@ -163,7 +161,6 @@ export const TrialModal: React.FC<TrialModalProps> = ({
                 </div>
               </div>
 
-              {/* Goal & Experience */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">
@@ -198,7 +195,6 @@ export const TrialModal: React.FC<TrialModalProps> = ({
                 </div>
               </div>
 
-              {/* Time Slot & Date */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">
@@ -229,13 +225,11 @@ export const TrialModal: React.FC<TrialModalProps> = ({
                 </div>
               </div>
 
-              {/* Reassurance notes */}
               <div className="bg-iron-950/60 p-3 rounded-xl border border-iron-800 flex items-center gap-2.5 text-xs text-slate-400">
                 <ShieldCheck className="w-4 h-4 text-gold-400 shrink-0" />
                 <span>Zero registration fee. Bring sports shoes, gym wear, and valid ID.</span>
               </div>
 
-              {/* Submit CTA */}
               <button
                 type="submit"
                 className="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-gold-500 via-amber-500 to-amber-600 text-black font-extrabold uppercase tracking-wider text-sm shadow-[0_0_20px_rgba(245,158,11,0.3)] hover:brightness-110 active:scale-98 transition-all flex items-center justify-center gap-2"
@@ -245,7 +239,7 @@ export const TrialModal: React.FC<TrialModalProps> = ({
               </button>
             </form>
           ) : (
-            /* Success State - VIP Pass Card */
+
             <div className="space-y-6 text-center animate-fadeIn">
               <div className="w-16 h-16 bg-green-500/20 border border-green-500/40 rounded-full flex items-center justify-center mx-auto text-green-400 shadow-[0_0_20px_rgba(34,197,94,0.3)]">
                 <CheckCircle2 className="w-8 h-8" />
@@ -260,7 +254,6 @@ export const TrialModal: React.FC<TrialModalProps> = ({
                 </p>
               </div>
 
-              {/* Simulated Pass Graphic */}
               <div className="relative bg-gradient-to-br from-iron-950 via-iron-900 to-iron-950 border-2 border-gold-500/40 rounded-2xl p-5 shadow-2xl text-left overflow-hidden">
                 <div className="absolute -top-12 -right-12 w-32 h-32 bg-gold-500/10 rounded-full blur-2xl pointer-events-none" />
 
@@ -307,7 +300,6 @@ export const TrialModal: React.FC<TrialModalProps> = ({
                 </div>
               </div>
 
-              {/* Action Buttons */}
               <div className="space-y-3">
                 <a
                   href={getTrialWhatsAppUrl(formData)}

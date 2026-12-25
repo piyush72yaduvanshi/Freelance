@@ -15,7 +15,7 @@ export const AboutPage: React.FC = () => {
   return (
     <div className="py-12 sm:py-16 lg:py-24 bg-noir-950 min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
+
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-[0.2em] mb-4">
             <Sparkles className="w-3.5 h-3.5 text-gold-400" />
@@ -32,7 +32,6 @@ export const AboutPage: React.FC = () => {
           </p>
         </div>
 
-        {/* The Story & Visual Section */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-24">
           <div className="lg:col-span-6 space-y-6">
             <span className="text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold block">
@@ -86,7 +85,6 @@ export const AboutPage: React.FC = () => {
           </div>
         </div>
 
-        {/* 4 Brand Pillars Grid */}
         <div className="mb-24">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold block mb-2">
@@ -119,7 +117,6 @@ export const AboutPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Hygiene Guarantee */}
         <div className="bg-gradient-to-r from-noir-900 via-noir-850 to-noir-900 border border-gold-500/30 rounded-3xl p-8 sm:p-12 mb-20 shadow-2xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-4">

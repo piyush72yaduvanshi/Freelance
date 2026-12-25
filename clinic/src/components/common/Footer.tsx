@@ -22,7 +22,7 @@ export const Footer: React.FC = () => {
   return (
     <footer className="bg-slate-900 text-slate-300 pt-16 pb-12 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Top CTA Card inside footer */}
+
         <div className="bg-gradient-to-r from-brand-900 via-teal-900 to-slate-900 border border-brand-700/40 rounded-2xl p-8 sm:p-10 mb-16 shadow-2xl relative overflow-hidden">
           <div className="absolute right-0 top-0 translate-x-12 -translate-y-12 w-64 h-64 bg-teal-500/10 rounded-full blur-3xl pointer-events-none" />
           <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
@@ -60,7 +60,7 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 pb-12 border-b border-slate-800">
-          {/* Col 1: About Clinic */}
+
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-lg bg-teal-500 flex items-center justify-center text-slate-950 font-bold">
@@ -92,7 +92,6 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          {/* Col 2: Treatments */}
           <div className="space-y-4">
             <h4 className="text-white font-bold text-sm uppercase tracking-wider">
               Treatments
@@ -120,7 +119,6 @@ export const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Col 3: Consultation Hours & Quick Links */}
           <div className="space-y-4">
             <h4 className="text-white font-bold text-sm uppercase tracking-wider">
               OPD Timings
@@ -146,7 +144,6 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          {/* Col 4: Jhansi Address & Contact */}
           <div className="space-y-4">
             <h4 className="text-white font-bold text-sm uppercase tracking-wider">
               Jhansi Clinic
@@ -183,7 +180,6 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* Bottom copyright & disclaimer */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>© {new Date().getFullYear()} Careline Dental & Implant Center. All rights reserved.</p>
           <div className="flex items-center gap-4 text-[11px]">

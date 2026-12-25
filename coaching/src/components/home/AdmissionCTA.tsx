@@ -9,15 +9,14 @@ export const AdmissionCTA: React.FC = () => {
 
   return (
     <section className="py-16 sm:py-20 bg-gradient-to-br from-blue-900 via-indigo-950 to-slate-950 text-white relative overflow-hidden">
-      {/* Background glow effects */}
+
       <div className="absolute top-0 right-0 w-96 h-96 bg-brand-primary/30 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-slate-900/80 border border-blue-700/40 rounded-3xl p-8 sm:p-12 md:p-16 backdrop-blur-xl shadow-2xl">
           <div className="max-w-3xl mx-auto text-center">
-            
-            {/* Urgency Pill */}
+
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-bold uppercase tracking-wider mb-6">
               <Flame className="w-4 h-4 fill-amber-400 text-amber-400" />
               <span>Limited 40 Students Per Batch Only</span>
@@ -34,7 +33,6 @@ export const AdmissionCTA: React.FC = () => {
               Seats for upcoming SSC CGL 2025 and UP Police SI target batches are filling fast. Book your 2-Day Free Trial Pass today and inspect our classes before enrollment.
             </p>
 
-            {/* Checkpoints */}
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-xs text-slate-300 font-semibold">
               <span className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400" /> 2 Days Free Demo Classes
@@ -47,7 +45,6 @@ export const AdmissionCTA: React.FC = () => {
               </span>
             </div>
 
-            {/* CTAs */}
             <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
               <button
                 onClick={() => openCounsellingModal("Upcoming Fresh Target Batch")}

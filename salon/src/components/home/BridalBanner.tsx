@@ -9,13 +9,13 @@ export const BridalBanner: React.FC = () => {
 
   return (
     <section className="py-20 lg:py-28 bg-gradient-to-b from-noir-950 via-noir-900 to-noir-950 relative overflow-hidden border-y border-gold-500/20">
-      {/* Editorial Decorative Background Elements */}
+
       <div className="absolute top-0 right-0 w-96 h-96 bg-gold-500/5 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-amber-600/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          {/* Left Imagery Grid (5 cols) */}
+
           <div className="lg:col-span-5 grid grid-cols-2 gap-4">
             <div className="space-y-4">
               <div className="h-60 sm:h-72 rounded-xl overflow-hidden border border-gold-500/30 shadow-2xl relative group">
@@ -70,7 +70,6 @@ export const BridalBanner: React.FC = () => {
             </div>
           </div>
 
-          {/* Right Editorial Bridal Pitch (7 cols) */}
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-[0.2em]">
               <Crown className="w-3.5 h-3.5 text-gold-400" />
@@ -86,7 +85,6 @@ export const BridalBanner: React.FC = () => {
               Your wedding is a once-in-a-lifetime milestone. At Noiré Studio, our Master Artists combine Temptu Airbrush longevity with timeless heritage elegance to ensure you look breathtaking from every angle in 4K photography.
             </p>
 
-            {/* Inclusions Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 py-2">
               {[
                 'Private Champagne Vanity Lounge for Bride & Family',
@@ -103,7 +101,6 @@ export const BridalBanner: React.FC = () => {
               ))}
             </div>
 
-            {/* CTAs */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
               <Button
                 variant="gold"

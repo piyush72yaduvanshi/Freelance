@@ -12,8 +12,7 @@ export const FacultyCard: React.FC<FacultyCardProps> = ({ faculty }) => {
 
   return (
     <div className="bg-white rounded-2xl border border-slate-200 shadow-card hover:shadow-card-hover transition-all duration-300 overflow-hidden flex flex-col justify-between group">
-      
-      {/* Top Banner & Photo */}
+
       <div className="p-6 pb-4">
         <div className="flex items-start gap-4">
           <img
@@ -42,7 +41,6 @@ export const FacultyCard: React.FC<FacultyCardProps> = ({ faculty }) => {
           {faculty.bio}
         </p>
 
-        {/* Specialization tags */}
         <div className="mt-4">
           <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-2">Key Focus Areas:</p>
           <div className="flex flex-wrap gap-1.5">
@@ -54,7 +52,6 @@ export const FacultyCard: React.FC<FacultyCardProps> = ({ faculty }) => {
           </div>
         </div>
 
-        {/* Key Achievements */}
         <div className="mt-4 pt-3 border-t border-slate-100 space-y-1.5">
           {faculty.achievements.map((ach, idx) => (
             <div key={idx} className="flex items-start gap-2 text-xs text-slate-700">
@@ -66,7 +63,6 @@ export const FacultyCard: React.FC<FacultyCardProps> = ({ faculty }) => {
 
       </div>
 
-      {/* Card CTA */}
       <div className="p-4 bg-slate-50 border-t border-slate-100">
         <button
           onClick={() => openCounsellingModal(`Class Demo with ${faculty.name} (${faculty.subject})`)}

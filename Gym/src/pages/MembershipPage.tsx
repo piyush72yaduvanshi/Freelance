@@ -31,7 +31,7 @@ export const MembershipPage: React.FC = () => {
 
   return (
     <div className="py-12 lg:py-16 space-y-20">
-      {/* Top Header */}
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
         <SectionHeading
           badge="Transparent Pricing"
@@ -40,7 +40,6 @@ export const MembershipPage: React.FC = () => {
           subtitle="Choose the tier tailored to your ambitions. All memberships include full facility access, locker amenities, and coach onboarding."
         />
 
-        {/* Billing Cycle Switcher */}
         <div className="inline-flex items-center p-1.5 rounded-2xl bg-iron-900 border border-iron-750 shadow-inner">
           <button
             onClick={() => setBillingCycle('monthly')}
@@ -83,7 +82,6 @@ export const MembershipPage: React.FC = () => {
         </div>
       </div>
 
-      {/* 3 Pricing Cards */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
           {MEMBERSHIP_PLANS.map((plan) => {
@@ -99,7 +97,7 @@ export const MembershipPage: React.FC = () => {
                     : 'bg-iron-900/70 border border-iron-800 hover:border-iron-700'
                 }`}
               >
-                {/* Popular / VIP Badge */}
+
                 {plan.badge && (
                   <div
                     className={`absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full text-[11px] font-black uppercase tracking-widest shadow-lg ${
@@ -112,7 +110,6 @@ export const MembershipPage: React.FC = () => {
                   </div>
                 )}
 
-                {/* Plan Header */}
                 <div className="space-y-4">
                   <div className="pt-2">
                     <h3 className="font-display text-2xl sm:text-3xl font-bold uppercase text-white tracking-wide">
@@ -123,7 +120,6 @@ export const MembershipPage: React.FC = () => {
                     </p>
                   </div>
 
-                  {/* Pricing Display */}
                   <div className="pt-2 border-t border-iron-800">
                     <div className="flex items-baseline gap-1">
                       <span className="font-display text-4xl sm:text-5xl font-black text-white">
@@ -141,7 +137,6 @@ export const MembershipPage: React.FC = () => {
                     )}
                   </div>
 
-                  {/* Feature Checklist */}
                   <div className="pt-4 space-y-3">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-400 block">
                       Plan Inclusions:
@@ -167,7 +162,6 @@ export const MembershipPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Card Action Buttons */}
                 <div className="pt-8 space-y-2.5">
                   <a
                     href={getPlanWhatsAppUrl(plan.name, billingCycle, currentPrice)}
@@ -196,7 +190,6 @@ export const MembershipPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Feature Comparison Matrix */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="rounded-3xl bg-iron-900/60 border border-iron-800 p-6 sm:p-10 shadow-2xl space-y-6">
           <h3 className="font-display text-2xl sm:text-3xl font-bold uppercase text-white text-center">
@@ -268,7 +261,6 @@ export const MembershipPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Membership FAQs */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <SectionHeading
           badge="Frequently Asked Questions"

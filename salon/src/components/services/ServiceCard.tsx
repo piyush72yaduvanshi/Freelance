@@ -21,7 +21,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, featured = fa
           : 'border-noir-800 hover:border-gold-500/30'
       }`}
     >
-      {/* Image Thumbnail */}
+
       <div className="relative h-56 w-full overflow-hidden bg-noir-950">
         <img
           src={service.image}
@@ -31,7 +31,6 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, featured = fa
         />
         <div className="absolute inset-0 bg-gradient-to-t from-noir-900 via-noir-900/30 to-transparent" />
 
-        {/* Badges */}
         <div className="absolute top-3 left-3 flex items-center gap-2">
           <span className="px-2.5 py-1 rounded bg-noir-950/85 backdrop-blur-md border border-noir-700 text-[10px] font-semibold uppercase tracking-wider text-ivory-200">
             {service.categoryName}
@@ -43,17 +42,15 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, featured = fa
           )}
         </div>
 
-        {/* Duration Chip */}
         <div className="absolute bottom-3 right-3 flex items-center gap-1.5 px-2.5 py-1 rounded bg-noir-950/90 backdrop-blur-md border border-noir-700 text-[11px] text-ivory-300">
           <Clock className="w-3 h-3 text-gold-400" />
           <span>{service.duration}</span>
         </div>
       </div>
 
-      {/* Content */}
       <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
         <div>
-          {/* Price Header */}
+
           <div className="flex items-baseline justify-between gap-2 mb-2">
             <h3 className="font-serif text-xl sm:text-2xl font-normal text-ivory-50 group-hover:text-gold-200 transition-colors leading-snug">
               {service.title}
@@ -78,7 +75,6 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, featured = fa
             {service.description}
           </p>
 
-          {/* Features Checklist */}
           <ul className="space-y-2 border-t border-noir-800/80 pt-3">
             {service.features.slice(0, 3).map((feat, idx) => (
               <li key={idx} className="flex items-start gap-2 text-xs text-ivory-300/90">
@@ -89,7 +85,6 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, featured = fa
           </ul>
         </div>
 
-        {/* Action Buttons */}
         <div className="pt-4 border-t border-noir-800 space-y-2">
           <Button
             variant={service.popular ? 'gold' : 'primary'}

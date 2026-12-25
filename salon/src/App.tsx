@@ -24,13 +24,11 @@ export const App: React.FC = () => {
     <ToastProvider>
       <BookingProvider>
         <div className="flex flex-col min-h-screen bg-noir-950 text-ivory-100 font-sans selection:bg-gold-500 selection:text-noir-950">
-          {/* Top Demo Portfolio Indicator */}
+
           <DemoBanner />
 
-          {/* Sticky Luxury Navbar */}
           <Navbar />
 
-          {/* Page Routing */}
           <main className="flex-grow">
             <Routes>
               <Route path="/" element={<HomePage />} />
@@ -45,16 +43,12 @@ export const App: React.FC = () => {
             </Routes>
           </main>
 
-          {/* Editorial Footer */}
           <Footer />
 
-          {/* Global Floating Actions & Quick Conversion Bar */}
           <WhatsAppFloating />
 
-          {/* Universal Interactive VIP Booking Modal */}
           <BookingModal />
 
-          {/* Toast Notification Stream */}
           <ToastContainer />
         </div>
       </BookingProvider>

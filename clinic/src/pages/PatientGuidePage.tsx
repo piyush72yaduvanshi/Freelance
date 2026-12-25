@@ -63,7 +63,7 @@ export const PatientGuidePage: React.FC = () => {
 
   return (
     <div className="space-y-20 sm:space-y-28 pb-16">
-      {/* Page Hero */}
+
       <section className="bg-gradient-to-br from-brand-50 via-white to-sky-50 pt-10 sm:pt-16 pb-12 sm:pb-16 border-b border-slate-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-50 border border-brand-200 text-brand-800">
@@ -79,7 +79,6 @@ export const PatientGuidePage: React.FC = () => {
         </div>
       </section>
 
-      {/* First Visit Steps */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           badge="Your First Visit"
@@ -102,7 +101,6 @@ export const PatientGuidePage: React.FC = () => {
           ))}
         </div>
 
-        {/* What to Bring */}
         <div className="mt-12 bg-teal-50 border border-teal-200 rounded-2xl p-6 sm:p-8 max-w-3xl mx-auto">
           <h3 className="text-base font-bold text-teal-900 flex items-center gap-2 mb-4">
             <ClipboardCheck className="w-5 h-5 text-teal-700" />
@@ -126,7 +124,6 @@ export const PatientGuidePage: React.FC = () => {
         </div>
       </section>
 
-      {/* Aftercare Guides (Tabbed) */}
       <section className="bg-slate-50/80 py-16 sm:py-20 border-y border-slate-200/60">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
@@ -135,7 +132,6 @@ export const PatientGuidePage: React.FC = () => {
             subtitle="Follow these guidelines for a smooth recovery. These are general instructions — your doctor may customize them for your specific case."
           />
 
-          {/* Tabs */}
           <div className="flex flex-wrap gap-2 justify-center mb-8">
             {AFTERCARE_GUIDELINES.map((guide, idx) => (
               <button
@@ -152,7 +148,6 @@ export const PatientGuidePage: React.FC = () => {
             ))}
           </div>
 
-          {/* Active Tab Content */}
           {AFTERCARE_GUIDELINES.map((guide, idx) => {
             if (idx !== activeAftercare) return null;
             return (
@@ -160,7 +155,7 @@ export const PatientGuidePage: React.FC = () => {
                 <h3 className="text-lg font-bold text-slate-900">{guide.title}</h3>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  {/* Do's */}
+
                   <div className="space-y-3">
                     <h4 className="text-sm font-bold text-emerald-800 flex items-center gap-1.5">
                       <CheckCircle className="w-4 h-4 text-emerald-600" />
@@ -176,7 +171,6 @@ export const PatientGuidePage: React.FC = () => {
                     </ul>
                   </div>
 
-                  {/* Don'ts */}
                   <div className="space-y-3">
                     <h4 className="text-sm font-bold text-red-800 flex items-center gap-1.5">
                       <XCircle className="w-4 h-4 text-red-500" />
@@ -205,7 +199,6 @@ export const PatientGuidePage: React.FC = () => {
         </div>
       </section>
 
-      {/* FAQ Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           badge="Frequently Asked Questions"
@@ -216,7 +209,6 @@ export const PatientGuidePage: React.FC = () => {
         <FAQAccordion faqs={FAQS} />
       </section>
 
-      {/* CTA */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
           Have More Questions? We're Happy to Help.

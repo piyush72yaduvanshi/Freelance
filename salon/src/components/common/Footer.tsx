@@ -10,10 +10,9 @@ export const Footer: React.FC = () => {
 
   return (
     <footer className="bg-noir-950 border-t border-gold-500/20 text-ivory-300 relative overflow-hidden">
-      {/* Subtle background glow */}
+
       <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-96 h-96 bg-gold-500/5 rounded-full blur-3xl pointer-events-none" />
 
-      {/* Top Newsletter / VIP Lounge Banner */}
       <div className="border-b border-noir-850 py-10 px-4 sm:px-6 lg:px-8 bg-noir-900/60">
         <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-6">
           <div>
@@ -49,10 +48,9 @@ export const Footer: React.FC = () => {
         </div>
       </div>
 
-      {/* Main Footer Grid */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8">
-          {/* Brand Col */}
+
           <div className="lg:col-span-2 space-y-4">
             <Link to="/" className="inline-flex flex-col group">
               <div className="flex items-center gap-2">
@@ -89,7 +87,6 @@ export const Footer: React.FC = () => {
               </div>
             </div>
 
-            {/* Socials */}
             <div className="flex items-center gap-3 pt-2">
               <a
                 href={BUSINESS_CONFIG.socials.instagram}
@@ -121,7 +118,6 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          {/* Quick Links */}
           <div className="space-y-4">
             <h4 className="font-serif text-lg text-ivory-50 tracking-wide">
               The Salon
@@ -160,7 +156,6 @@ export const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Services Menu */}
           <div className="space-y-4">
             <h4 className="font-serif text-lg text-ivory-50 tracking-wide">
               Key Rituals
@@ -199,7 +194,6 @@ export const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Studio Hours & Address */}
           <div className="space-y-4">
             <h4 className="font-serif text-lg text-ivory-50 tracking-wide">
               Jhansi Atelier
@@ -245,7 +239,6 @@ export const Footer: React.FC = () => {
         </div>
       </div>
 
-      {/* Copyright & Demo Notice Bar */}
       <div className="border-t border-noir-850 py-6 px-4 sm:px-6 lg:px-8 text-xs text-ivory-400 bg-noir-950">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
           <p>© {new Date().getFullYear()} NOIRÉ STUDIO (Jhansi). All rights reserved.</p>

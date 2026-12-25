@@ -1,12 +1,12 @@
 import React from 'react';
 import { SectionHeading } from '../common/SectionHeading';
-import { 
-  Zap, 
-  BookOpen, 
-  Library, 
-  HelpCircle, 
-  Monitor, 
-  FileText, 
+import {
+  Zap,
+  BookOpen,
+  Library,
+  HelpCircle,
+  Monitor,
+  FileText,
   Sparkles,
   ArrowRight
 } from 'lucide-react';
@@ -63,19 +63,18 @@ export const WhyChooseUs: React.FC = () => {
   return (
     <section className="py-16 sm:py-24 bg-white relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         <SectionHeading
           badge="The Vidyarthi Edge Difference"
           title="Why 4,850+ Bundelkhand Aspirants Chose Our Classroom Framework"
           subtitle="We don't just teach theory; we build high-speed exam-clearing machines through discipline, timed drills, and relentless doubt solving."
         />
 
-        {/* 6-Grid Feature Pillars */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {pillars.map((pillar, idx) => {
             const Icon = pillar.icon;
             return (
-              <div 
+              <div
                 key={idx}
                 className="bg-slate-50 rounded-2xl p-6 sm:p-7 border border-slate-200/80 hover:border-brand-primary/40 hover:bg-blue-50/20 transition-all duration-300 group"
               >
@@ -93,7 +92,6 @@ export const WhyChooseUs: React.FC = () => {
           })}
         </div>
 
-        {/* Bottom Banner callout */}
         <div className="mt-12 bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl">
           <div className="flex items-center gap-4 text-center sm:text-left">
             <div className="w-12 h-12 rounded-xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center shrink-0">

@@ -38,7 +38,7 @@ export const AppointmentModal: React.FC = () => {
 
   useEffect(() => {
     if (isOpen) {
-      // Set default tomorrow date
+
       const tomorrow = new Date();
       tomorrow.setDate(tomorrow.getDate() + 1);
       const formattedDate = tomorrow.toISOString().split('T')[0];
@@ -87,7 +87,6 @@ export const AppointmentModal: React.FC = () => {
 
     setIsSubmitting(true);
 
-    // Simulate realistic booking submission
     setTimeout(() => {
       setIsSubmitting(false);
       setIsSuccess(true);
@@ -114,7 +113,7 @@ export const AppointmentModal: React.FC = () => {
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto flex items-center justify-center p-4 sm:p-6 bg-slate-950/70 backdrop-blur-sm animate-fadeIn">
       <div className="relative w-full max-w-2xl bg-white rounded-3xl shadow-2xl border border-slate-100 overflow-hidden">
-        {/* Header */}
+
         <div className="bg-gradient-to-r from-brand-700 via-brand-600 to-sky-700 p-6 sm:p-8 text-white relative">
           <button
             onClick={closeBookingModal}
@@ -137,7 +136,6 @@ export const AppointmentModal: React.FC = () => {
           </p>
         </div>
 
-        {/* Modal Body */}
         <div className="p-6 sm:p-8 max-h-[75vh] overflow-y-auto">
           {isSuccess ? (
             <div className="text-center py-6 space-y-6">
@@ -157,7 +155,6 @@ export const AppointmentModal: React.FC = () => {
                 </p>
               </div>
 
-              {/* Summary Card */}
               <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-5 text-left text-xs text-slate-700 space-y-2.5 max-w-md mx-auto">
                 <div className="flex justify-between border-b border-slate-200/60 pb-2">
                   <span className="text-slate-500">Treatment:</span>
@@ -185,7 +182,6 @@ export const AppointmentModal: React.FC = () => {
                 </div>
               </div>
 
-              {/* WhatsApp Sync Button */}
               <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
                 <button
                   onClick={handleWhatsAppShare}
@@ -204,7 +200,7 @@ export const AppointmentModal: React.FC = () => {
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-5">
-              {/* Emergency Alert Checkbox */}
+
               <div className="flex items-center gap-3 p-3.5 bg-amber-50/80 border border-amber-200 rounded-xl text-xs text-amber-900">
                 <input
                   type="checkbox"
@@ -218,7 +214,6 @@ export const AppointmentModal: React.FC = () => {
                 </label>
               </div>
 
-              {/* Name & Phone */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
@@ -273,7 +268,6 @@ export const AppointmentModal: React.FC = () => {
                 </div>
               </div>
 
-              {/* Treatment & Doctor */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
@@ -310,7 +304,6 @@ export const AppointmentModal: React.FC = () => {
                 </div>
               </div>
 
-              {/* Date & Time Slot */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
@@ -349,7 +342,6 @@ export const AppointmentModal: React.FC = () => {
                 </div>
               </div>
 
-              {/* Additional notes */}
               <div>
                 <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
                   Specific Symptoms / Questions (Optional)
@@ -363,7 +355,6 @@ export const AppointmentModal: React.FC = () => {
                 />
               </div>
 
-              {/* Trust badges inside modal */}
               <div className="flex items-center gap-4 text-xs text-slate-500 pt-1">
                 <div className="flex items-center gap-1">
                   <ShieldCheck className="w-4 h-4 text-brand-600" />
@@ -375,7 +366,6 @@ export const AppointmentModal: React.FC = () => {
                 </div>
               </div>
 
-              {/* Action Buttons */}
               <div className="pt-3 flex items-center justify-end gap-3 border-t border-slate-100">
                 <button
                   type="button"

@@ -29,7 +29,7 @@ export const DoctorsPage: React.FC = () => {
 
   return (
     <div className="space-y-20 sm:space-y-28 pb-16">
-      {/* Page Hero */}
+
       <section className="bg-gradient-to-br from-brand-50 via-white to-sky-50 pt-10 sm:pt-16 pb-12 sm:pb-16 border-b border-slate-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-50 border border-brand-200 text-brand-800">
@@ -43,7 +43,6 @@ export const DoctorsPage: React.FC = () => {
             Experienced, compassionate, and dedicated to delivering world-class dental care in Jhansi. Every treatment decision is backed by years of clinical expertise.
           </p>
 
-          {/* Department Filters */}
           <div className="flex flex-wrap items-center justify-center gap-2 pt-4">
             {departments.map((dept) => (
               <button
@@ -62,7 +61,6 @@ export const DoctorsPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Doctor Profiles */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         {filteredDoctors.map((doc, idx) => (
           <article
@@ -71,7 +69,7 @@ export const DoctorsPage: React.FC = () => {
             className="scroll-mt-32 bg-white border border-slate-200/80 rounded-3xl shadow-soft overflow-hidden"
           >
             <div className={`grid grid-cols-1 lg:grid-cols-12 gap-0 ${idx % 2 === 1 ? 'lg:[direction:rtl]' : ''}`}>
-              {/* Photo */}
+
               <div className="lg:col-span-4 relative bg-slate-100 overflow-hidden aspect-[3/4] sm:aspect-[4/5] lg:aspect-auto">
                 <img
                   src={doc.image}
@@ -85,9 +83,8 @@ export const DoctorsPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Profile Details */}
               <div className={`lg:col-span-8 p-6 sm:p-8 lg:p-10 space-y-6 ${idx % 2 === 1 ? 'lg:[direction:ltr]' : ''}`}>
-                {/* Name & Designation (desktop) */}
+
                 <div className="hidden lg:block space-y-1">
                   <div className="flex flex-wrap items-center gap-2.5">
                     <h2 className="text-3xl font-extrabold text-slate-900">{doc.name}</h2>
@@ -114,10 +111,8 @@ export const DoctorsPage: React.FC = () => {
                   <p className="text-xs text-slate-500 font-mono">Registration: {doc.regNumber}</p>
                 </div>
 
-                {/* Bio */}
                 <p className="text-sm text-slate-600 leading-relaxed">{doc.bio}</p>
 
-                {/* Qualifications & Education */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   <div className="space-y-3">
                     <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
@@ -150,7 +145,6 @@ export const DoctorsPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Specialties */}
                 <div className="space-y-3">
                   <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
                     <Sparkles className="w-4 h-4 text-brand-600" />
@@ -168,7 +162,6 @@ export const DoctorsPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Awards */}
                 {doc.awards && doc.awards.length > 0 && (
                   <div className="space-y-3">
                     <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
@@ -186,7 +179,6 @@ export const DoctorsPage: React.FC = () => {
                   </div>
                 )}
 
-                {/* Consultation Schedule */}
                 <div className="space-y-3">
                   <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
                     <Clock className="w-4 h-4 text-brand-600" />
@@ -214,7 +206,6 @@ export const DoctorsPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Book CTA */}
                 <div className="pt-3 border-t border-slate-100">
                   <button
                     onClick={() => openBookingModal({ doctorId: doc.id })}

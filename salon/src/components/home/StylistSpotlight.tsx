@@ -16,7 +16,6 @@ export const StylistSpotlight: React.FC = () => {
           subtitle="Trained in Mumbai, Singapore, and Zurich. Bringing international runway hair architecture and award-winning bridal techniques to Jhansi."
         />
 
-        {/* 3 Featured Masters */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 my-12">
           {TEAM_DATA.slice(0, 3).map((member) => (
             <TeamCard key={member.id} member={member} />

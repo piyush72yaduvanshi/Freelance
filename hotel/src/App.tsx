@@ -43,13 +43,12 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#FBF9F4] text-[#0F2421] overflow-x-hidden">
-      {/* Demo Bar */}
+
       <div className="bg-[#0B1C19] text-[#E6D5B3] text-[11px] py-2 px-4 text-center tracking-wide">
         <Sparkles className="w-3.5 h-3.5 inline mr-1.5 text-[#C9A45C]" />
         DEMO SHOWCASE: The Bundela Grand — Luxury Heritage Hospitality Concept | Jhansi–Orchha Road
       </div>
 
-      {/* Navbar */}
       <header className="sticky top-0 z-40 bg-[#FBF9F4]/95 backdrop-blur-md border-b border-[#E5DEC9]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
           <a href="#top" className="flex items-center gap-2.5">
@@ -82,7 +81,6 @@ export default function App() {
         )}
       </header>
 
-      {/* Hero */}
       <section id="top" className="relative min-h-[82vh] flex items-center bg-[#0F2421] text-white overflow-hidden">
         <img
           src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1800&q=85"
@@ -104,7 +102,6 @@ export default function App() {
             </p>
           </div>
 
-          {/* Interactive Booking Bar */}
           <div className="bg-[#FBF9F4] text-[#0F2421] rounded-3xl p-4 sm:p-5 shadow-2xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 items-end max-w-5xl">
             <div className="lg:col-span-3">
               <label className="text-[11px] uppercase tracking-wider font-bold text-[#6E7874] flex items-center gap-1.5 mb-1.5"><Calendar className="w-3.5 h-3.5 text-[#C9A45C]" /> Check-In</label>
@@ -129,7 +126,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Rooms & Suites */}
       <section id="rooms" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
           <div>
@@ -186,7 +182,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Amenities */}
       <section id="amenities" className="bg-[#0F2421] text-[#FBF9F4] py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-12">
@@ -212,7 +207,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Dining */}
       <section id="dining" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <p className="text-xs uppercase tracking-[0.22em] text-[#B08A40] font-bold mb-2">Culinary Craft</p>
@@ -235,7 +229,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Special Offers */}
       <section id="offers" className="bg-[#F3EDE0] py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
@@ -260,7 +253,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Gallery */}
       <section id="gallery" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center mb-10">
           <p className="text-xs uppercase tracking-[0.22em] text-[#B08A40] font-bold mb-2">Visual Tour</p>
@@ -275,7 +267,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Guest Reviews */}
       <section className="bg-[#F3EDE0] py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
@@ -301,7 +292,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Contact */}
       <section id="contact" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
         <div className="grid lg:grid-cols-12 rounded-[2rem] overflow-hidden bg-white border border-[#E5DEC9] shadow-lg">
           <div className="lg:col-span-5 bg-[#0F2421] text-[#FBF9F4] p-8 sm:p-10 space-y-6">
@@ -339,7 +329,6 @@ export default function App() {
         <p>© {new Date().getFullYear()} The Bundela Grand — Demo Hospitality Portfolio Website. Fictional sample business & pricing.</p>
       </footer>
 
-      {/* Room Detail Modal */}
       {selectedRoom && (
         <div className="fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4" onClick={() => setSelectedRoom(null)}>
           <div className="bg-[#FBF9F4] rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl" onClick={(e) => e.stopPropagation()}>
@@ -374,7 +363,6 @@ export default function App() {
         </div>
       )}
 
-      {/* Booking Modal */}
       {bookingRoom && (
         <div className="fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4" onClick={() => setBookingRoom(null)}>
           <div className="bg-[#FBF9F4] rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl space-y-5 relative" onClick={(e) => e.stopPropagation()}>

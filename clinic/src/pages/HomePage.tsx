@@ -24,20 +24,19 @@ import { SectionHeader } from '../components/ui/SectionHeader';
 export const HomePage: React.FC = () => {
   const { openBookingModal } = useAppointmentModal();
 
-
   return (
     <div className="space-y-20 sm:space-y-28">
-      {/* 1. HERO SECTION */}
+
       <section className="relative overflow-hidden pt-8 sm:pt-14 pb-16 sm:pb-24 gradient-hero-bg">
-        {/* Soft background decorative blobs */}
+
         <div className="absolute top-10 right-10 w-96 h-96 bg-brand-200/40 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-10 w-80 h-80 bg-sky-200/30 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-            {/* Left Col: Main Value Proposition & CTAs */}
+
             <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
-              {/* Trust Badge */}
+
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-brand-200/80 shadow-soft text-brand-800 text-xs font-bold tracking-wide">
                 <span className="w-2 h-2 rounded-full bg-brand-500 animate-ping" />
                 <span>Premier Dental & Implant Facility in Jhansi</span>
@@ -45,7 +44,6 @@ export const HomePage: React.FC = () => {
                 <span className="hidden sm:inline text-slate-600 font-medium">Civil Lines</span>
               </div>
 
-              {/* Main Headline */}
               <h1 className="text-4xl sm:text-5xl xl:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.12]">
                 Confident Smiles Start With{' '}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-sky-600">
@@ -53,12 +51,10 @@ export const HomePage: React.FC = () => {
                 </span>
               </h1>
 
-              {/* Subheading */}
               <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
                 Experience gentle, computer-guided dental implants, single-sitting painless root canals, and invisible clear aligners in a hygienic European-standard clinic in Jhansi.
               </p>
 
-              {/* Primary & Secondary CTAs */}
               <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
                 <button
                   onClick={() => openBookingModal()}
@@ -77,7 +73,6 @@ export const HomePage: React.FC = () => {
                 </Link>
               </div>
 
-              {/* Quick Trust Checklist */}
               <div className="pt-4 grid grid-cols-2 sm:grid-cols-3 gap-3 text-left">
                 <div className="flex items-center gap-2 text-xs font-semibold text-slate-700 bg-white/80 p-2.5 rounded-xl border border-slate-200/60 shadow-xs">
                   <CheckCircle className="w-4 h-4 text-brand-600 shrink-0" />
@@ -94,10 +89,9 @@ export const HomePage: React.FC = () => {
               </div>
             </div>
 
-            {/* Right Col: Hero Visual + Interactive Floating Cards */}
             <div className="lg:col-span-5 relative">
               <div className="relative mx-auto max-w-md lg:max-w-none">
-                {/* Main Hero Image */}
+
                 <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] sm:aspect-[5/4] bg-slate-100">
                   <img
                     src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80"
@@ -116,7 +110,6 @@ export const HomePage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Floating Card 1: Experience & Doctor Badge */}
                 <div className="absolute -top-6 -left-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-card border border-slate-100 hidden sm:flex items-center gap-3 animate-float">
                   <div className="w-12 h-12 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center font-bold">
                     <Award className="w-6 h-6" />
@@ -133,7 +126,6 @@ export const HomePage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Floating Card 2: Patients Treated */}
                 <div className="absolute -bottom-6 -right-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-card border border-slate-100 hidden sm:flex items-center gap-3">
                   <div className="w-12 h-12 rounded-xl bg-sky-50 text-sky-700 flex items-center justify-center font-bold">
                     <Users className="w-6 h-6" />
@@ -149,7 +141,6 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 2. STATS BAR */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 sm:-mt-16 relative z-20">
         <div className="bg-white rounded-3xl shadow-card border border-slate-100 p-6 sm:p-8 grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 divide-y sm:divide-y-0 sm:divide-x divide-slate-100">
           {CLINIC_CONFIG.stats.map((stat, idx) => (
@@ -164,7 +155,6 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 3. TREATMENTS SECTION (All 8 Core Areas) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           badge="Specialized Treatments"
@@ -178,7 +168,7 @@ export const HomePage: React.FC = () => {
               key={treatment.id}
               className="bg-white rounded-2xl border border-slate-200/80 shadow-soft hover:shadow-hover hover:border-brand-300 transition-all duration-300 flex flex-col overflow-hidden group"
             >
-              {/* Image with subtle zoom */}
+
               <div className="relative aspect-[16/10] overflow-hidden bg-slate-100">
                 <img
                   src={treatment.image}
@@ -198,7 +188,6 @@ export const HomePage: React.FC = () => {
                 )}
               </div>
 
-              {/* Content */}
               <div className="p-5 flex-grow flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
                   <h3 className="font-bold text-lg text-slate-900 group-hover:text-brand-700 transition-colors">
@@ -241,7 +230,6 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 4. DOCTORS PREVIEW */}
       <section className="bg-slate-50/80 py-16 sm:py-20 border-y border-slate-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
@@ -308,7 +296,6 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 5. MODERN TECHNOLOGY & STERILIZATION */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-5 space-y-6">
@@ -363,7 +350,6 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 6. PATIENT GUIDE 4-STEP WORKFLOW */}
       <section className="bg-gradient-to-br from-brand-900 via-teal-950 to-slate-950 text-white py-16 sm:py-20 rounded-3xl mx-4 sm:mx-6 lg:mx-8 shadow-2xl relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center max-w-3xl mx-auto space-y-3 mb-14">
@@ -406,7 +392,6 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 7. PATIENT REVIEWS & GOOGLE RATING */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           badge="Verified Patient Feedback"
@@ -443,7 +428,6 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 8. FINAL APPOINTMENT BOOKING CTA */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
         <div className="bg-gradient-to-r from-teal-700 via-brand-700 to-sky-800 rounded-3xl p-8 sm:p-12 text-white shadow-2xl relative overflow-hidden">
           <div className="max-w-2xl space-y-4">

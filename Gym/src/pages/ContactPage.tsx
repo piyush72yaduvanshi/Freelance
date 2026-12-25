@@ -47,7 +47,7 @@ export const ContactPage: React.FC = () => {
 
   return (
     <div className="py-12 lg:py-16 space-y-16">
-      {/* Page Header */}
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Reach Our Jhansi Floor"
@@ -57,12 +57,11 @@ export const ContactPage: React.FC = () => {
         />
       </div>
 
-      {/* Main Grid: Info Cards + Trial Form */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-          {/* Left Column: Contact Cards */}
+
           <div className="lg:col-span-5 space-y-6">
-            {/* Location Card */}
+
             <div className="glass-card p-6 rounded-2xl border border-iron-800 space-y-3">
               <div className="flex items-center gap-3 text-crimson-500">
                 <div className="w-10 h-10 rounded-xl bg-crimson-600/10 border border-crimson-600/30 flex items-center justify-center">
@@ -95,7 +94,6 @@ export const ContactPage: React.FC = () => {
               </div>
             </div>
 
-            {/* Quick Actions Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="glass-card p-5 rounded-2xl border border-iron-800 space-y-3">
                 <div className="w-9 h-9 rounded-xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400">
@@ -132,7 +130,6 @@ export const ContactPage: React.FC = () => {
               </div>
             </div>
 
-            {/* Operating Hours Card */}
             <div className="glass-card p-6 rounded-2xl border border-iron-800 space-y-3">
               <div className="flex items-center gap-3 text-gold-400">
                 <div className="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center">
@@ -163,7 +160,6 @@ export const ContactPage: React.FC = () => {
             </div>
           </div>
 
-          {/* Right Column: Trial Pass Booking Form */}
           <div className="lg:col-span-7">
             <div className="rounded-3xl bg-iron-900/80 border border-iron-750 p-6 sm:p-8 lg:p-10 shadow-2xl space-y-6">
               <div>
@@ -181,7 +177,7 @@ export const ContactPage: React.FC = () => {
 
               {!isSuccess ? (
                 <form onSubmit={handleSubmit} className="space-y-4">
-                  {/* Name */}
+
                   <div>
                     <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">
                       Full Name <span className="text-crimson-500">*</span>
@@ -200,7 +196,6 @@ export const ContactPage: React.FC = () => {
                     )}
                   </div>
 
-                  {/* Phone & Email */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">
@@ -234,7 +229,6 @@ export const ContactPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Goal & Program */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">
@@ -272,7 +266,6 @@ export const ContactPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Slot & Date */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">
@@ -303,13 +296,11 @@ export const ContactPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Reassurance */}
                   <div className="bg-iron-950/70 p-3.5 rounded-xl border border-iron-800 flex items-center gap-2.5 text-xs text-slate-400">
                     <ShieldCheck className="w-4 h-4 text-gold-400 shrink-0" />
                     <span>Free pass includes floor workout, locker, and 15-min coach consultation.</span>
                   </div>
 
-                  {/* Submit */}
                   <button
                     type="submit"
                     className="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-gold-500 via-amber-500 to-amber-600 text-black font-extrabold uppercase tracking-wider text-sm shadow-[0_0_25px_rgba(245,158,11,0.35)] hover:brightness-110 active:scale-98 transition-all flex items-center justify-center gap-2"
@@ -319,7 +310,7 @@ export const ContactPage: React.FC = () => {
                   </button>
                 </form>
               ) : (
-                /* Success Card */
+
                 <div className="space-y-6 text-center animate-fadeIn py-4">
                   <div className="w-16 h-16 bg-green-500/20 border border-green-500/40 rounded-full flex items-center justify-center mx-auto text-green-400 shadow-[0_0_20px_rgba(34,197,94,0.3)]">
                     <CheckCircle2 className="w-8 h-8" />
@@ -334,7 +325,6 @@ export const ContactPage: React.FC = () => {
                     </p>
                   </div>
 
-                  {/* Pass Graphic */}
                   <div className="bg-gradient-to-br from-iron-950 via-iron-900 to-iron-950 border-2 border-gold-500/50 rounded-2xl p-6 shadow-2xl text-left space-y-4 relative overflow-hidden">
                     <div className="flex items-center justify-between border-b border-iron-800 pb-3">
                       <div>
@@ -370,7 +360,6 @@ export const ContactPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Actions */}
                   <div className="space-y-3">
                     <a
                       href={getTrialWhatsAppUrl(formData)}

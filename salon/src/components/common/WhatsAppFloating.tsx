@@ -8,7 +8,7 @@ export const WhatsAppFloating: React.FC = () => {
 
   return (
     <>
-      {/* Desktop Floating WhatsApp Button */}
+
       <aside aria-label="Quick contact" className="hidden sm:block fixed bottom-6 right-6 z-40">
         <a
           href={getWhatsAppLink()}
@@ -21,14 +21,12 @@ export const WhatsAppFloating: React.FC = () => {
           <span className="absolute -top-1 -right-1 w-3.5 h-3.5 rounded-full bg-gold-400 border-2 border-noir-950" />
           <MessageSquare className="w-6 h-6" />
 
-          {/* Hover Tooltip */}
           <span className="absolute right-16 px-3.5 py-1.5 rounded bg-noir-900 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-wider whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none shadow-xl">
             Chat with Salon Concierge
           </span>
         </a>
       </aside>
 
-      {/* Mobile Sticky Bottom Conversion Bar */}
       <nav aria-label="Mobile quick actions" className="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-noir-950/95 backdrop-blur-lg border-t border-gold-500/30 px-3 py-2 shadow-2xl">
         <div className="grid grid-cols-3 gap-2">
           <a

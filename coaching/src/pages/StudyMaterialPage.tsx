@@ -36,8 +36,7 @@ export const StudyMaterialPage: React.FC = () => {
   return (
     <div className="py-10 sm:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Header */}
+
         <div className="text-center max-w-3xl mx-auto mb-12">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 uppercase tracking-wider mb-3">
             <Download className="w-3.5 h-3.5 text-emerald-600" />
@@ -51,11 +50,9 @@ export const StudyMaterialPage: React.FC = () => {
           </p>
         </div>
 
-        {/* Search & Category Filter Bar */}
         <div className="bg-white p-4 sm:p-6 rounded-2xl border border-slate-200 shadow-sm mb-10">
           <div className="flex flex-col md:flex-row gap-4 items-center justify-between">
-            
-            {/* Search Input */}
+
             <div className="relative w-full md:w-80">
               <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
               <input
@@ -67,7 +64,6 @@ export const StudyMaterialPage: React.FC = () => {
               />
             </div>
 
-            {/* Category Filter Pills */}
             <div className="flex items-center gap-2 overflow-x-auto w-full md:w-auto pb-2 md:pb-0 scrollbar-none">
               {categories.map((cat) => (
                 <button
@@ -87,7 +83,6 @@ export const StudyMaterialPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Materials Grid */}
         {filteredMaterials.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {filteredMaterials.map((resource) => (
@@ -110,7 +105,6 @@ export const StudyMaterialPage: React.FC = () => {
           </div>
         )}
 
-        {/* Classroom Hardcopy Books Callout */}
         <div className="mt-16 bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white rounded-2xl p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
           <div>
             <span className="text-amber-400 text-xs font-bold uppercase tracking-wider block mb-1">

@@ -1,7 +1,7 @@
 import { ServiceItem } from '../types';
 
 export const SERVICES_DATA: ServiceItem[] = [
-  // 1. Haircut & Styling
+
   {
     id: 'haircut-signature-women',
     title: 'Couture Haircut & Blowout Ritual',
@@ -43,7 +43,6 @@ export const SERVICES_DATA: ServiceItem[] = [
     gender: 'women',
   },
 
-  // 2. Hair Color
   {
     id: 'color-balayage-lux',
     title: 'French Caramel Balayage & Melt',
@@ -83,7 +82,6 @@ export const SERVICES_DATA: ServiceItem[] = [
     gender: 'women',
   },
 
-  // 3. Hair Treatment
   {
     id: 'treatment-olaplex-repair',
     title: 'Olaplex Molecular Bond Reconstructive Therapy',
@@ -111,7 +109,6 @@ export const SERVICES_DATA: ServiceItem[] = [
     gender: 'unisex',
   },
 
-  // 4. Skin Care
   {
     id: 'skin-hydra-facial-luxe',
     title: 'Noiré Signature 9-Step Diamond Hydra-Facial',
@@ -139,7 +136,6 @@ export const SERVICES_DATA: ServiceItem[] = [
     gender: 'unisex',
   },
 
-  // 5. Bridal Suite
   {
     id: 'bridal-signature-makeup',
     title: 'Signature HD & Airbrush Bridal Makeup',
@@ -180,7 +176,6 @@ export const SERVICES_DATA: ServiceItem[] = [
     gender: 'women',
   },
 
-  // 6. Groom Aesthetics
   {
     id: 'groom-royal-package',
     title: 'The Maharaja Groom Wedding Transformation',
@@ -208,7 +203,6 @@ export const SERVICES_DATA: ServiceItem[] = [
     gender: 'men',
   },
 
-  // 7. Beard Styling
   {
     id: 'beard-royal-spa',
     title: 'Artisanal Hot Towel Beard Sculpt & Spa',
@@ -235,7 +229,6 @@ export const SERVICES_DATA: ServiceItem[] = [
     gender: 'men',
   },
 
-  // 8. Spa & Wellness
   {
     id: 'spa-swedish-aroma',
     title: 'Noiré Serenity Swedish Aromatherapy Spa',

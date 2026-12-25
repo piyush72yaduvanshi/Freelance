@@ -1,16 +1,16 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { 
-  GraduationCap, 
-  Phone, 
-  Menu, 
-  X, 
-  Sparkles, 
-  BookOpen, 
-  Award, 
-  Users, 
-  Download, 
-  Info, 
+import {
+  GraduationCap,
+  Phone,
+  Menu,
+  X,
+  Sparkles,
+  BookOpen,
+  Award,
+  Users,
+  Download,
+  Info,
   ChevronRight,
   Flame
 } from 'lucide-react';
@@ -32,7 +32,6 @@ export const Navbar: React.FC = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Close mobile menu on route change
   useEffect(() => {
     setMobileMenuOpen(false);
   }, [location.pathname]);
@@ -49,10 +48,9 @@ export const Navbar: React.FC = () => {
 
   return (
     <header className="sticky top-0 z-40 w-full bg-white shadow-sm transition-all duration-200">
-      {/* Top Demo Indicator */}
+
       <DemoBadge />
 
-      {/* Urgency Notification Banner */}
       {ACADEMY_CONFIG.urgencyBanner.enabled && (
         <div className="bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white text-xs py-2 px-3 border-b border-blue-800/40">
           <div className="max-w-7xl mx-auto flex items-center justify-between gap-3">
@@ -74,11 +72,9 @@ export const Navbar: React.FC = () => {
         </div>
       )}
 
-      {/* Main Navbar */}
       <div className={`transition-all duration-200 ${scrolled ? 'py-2.5 bg-white/95 backdrop-blur-md shadow-md' : 'py-3.5 bg-white'}`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-          
-          {/* Logo & Brand Identity */}
+
           <Link to="/" className="flex items-center gap-3 group focus:outline-none">
             <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-tr from-blue-900 to-brand-primary flex items-center justify-center text-white shadow-md shadow-brand-primary/20 group-hover:scale-105 transition-transform duration-200">
               <GraduationCap className="w-6 h-6 text-white" />
@@ -98,7 +94,6 @@ export const Navbar: React.FC = () => {
             </div>
           </Link>
 
-          {/* Desktop Navigation Links */}
           <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
             {navLinks.map((link) => {
               const isActive = location.pathname === link.path;
@@ -107,18 +102,18 @@ export const Navbar: React.FC = () => {
                   key={link.name}
                   to={link.path}
                   className={`relative px-3 py-1.5 rounded-lg text-sm font-semibold transition-all duration-150 flex items-center gap-1.5 ${
-                    isActive 
-                      ? 'text-brand-primary bg-blue-50/80 font-bold' 
+                    isActive
+                      ? 'text-brand-primary bg-blue-50/80 font-bold'
                       : 'text-slate-700 hover:text-brand-primary hover:bg-slate-50'
                   }`}
                 >
                   {link.name}
                   {link.badge && (
                     <span className={`text-[10px] font-extrabold px-1.5 py-0.2 rounded-full ${
-                      link.badge === 'AIR 42' 
-                        ? 'bg-amber-100 text-amber-800' 
-                        : link.badge === 'Free' 
-                        ? 'bg-emerald-100 text-emerald-800' 
+                      link.badge === 'AIR 42'
+                        ? 'bg-amber-100 text-amber-800'
+                        : link.badge === 'Free'
+                        ? 'bg-emerald-100 text-emerald-800'
                         : 'bg-blue-100 text-brand-primary'
                     }`}>
                       {link.badge}
@@ -129,7 +124,6 @@ export const Navbar: React.FC = () => {
             })}
           </nav>
 
-          {/* Right Action Buttons */}
           <div className="hidden sm:flex items-center gap-3">
             <a
               href={`tel:${ACADEMY_CONFIG.contact.phoneCall}`}
@@ -150,7 +144,6 @@ export const Navbar: React.FC = () => {
             </button>
           </div>
 
-          {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none"
@@ -161,7 +154,6 @@ export const Navbar: React.FC = () => {
         </div>
       </div>
 
-      {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
         <div className="lg:hidden bg-white border-b border-slate-200 shadow-xl px-4 pt-2 pb-6 animate-fadeIn">
           <div className="flex flex-col gap-1">

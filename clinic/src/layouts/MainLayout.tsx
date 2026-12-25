@@ -10,7 +10,6 @@ import { AppointmentModal } from '../components/booking/AppointmentModal';
 export const MainLayout: React.FC = () => {
   const { pathname } = useLocation();
 
-  // Automatically scroll to top on page navigation
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);

@@ -25,24 +25,19 @@ export const MainLayout: React.FC = () => {
 
   return (
     <div className="min-h-screen flex flex-col bg-iron-950 text-slate-100 selection:bg-gold-500 selection:text-black">
-      {/* Top Demo Disclosure Banner */}
+
       <DemoBadge />
 
-      {/* Main Athletic Navigation */}
       <Navbar onOpenTrialModal={() => handleOpenTrial()} />
 
-      {/* Main Page Body */}
       <main className="flex-grow">
         <Outlet context={{ onOpenTrialModal: handleOpenTrial }} />
       </main>
 
-      {/* Comprehensive Footer */}
       <Footer onOpenTrialModal={() => handleOpenTrial()} />
 
-      {/* Mobile Sticky Floating CTA Bar */}
       <MobileStickyCTA onOpenTrialModal={() => handleOpenTrial()} />
 
-      {/* Interactive Free Trial Pass Booking Modal */}
       <TrialModal
         isOpen={isTrialModalOpen}
         onClose={handleCloseTrial}

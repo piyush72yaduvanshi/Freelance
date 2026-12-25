@@ -10,7 +10,7 @@ export const TransformationsPage: React.FC = () => {
 
   return (
     <div className="py-12 lg:py-16 space-y-24">
-      {/* Top Header */}
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Real Member Journeys"
@@ -20,7 +20,6 @@ export const TransformationsPage: React.FC = () => {
         />
       </div>
 
-      {/* Transformations Grid */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         {TRANSFORMATIONS_DATA.map((item, index) => {
           const isEven = index % 2 === 0;
@@ -31,7 +30,7 @@ export const TransformationsPage: React.FC = () => {
               className="rounded-3xl bg-iron-900/60 border border-iron-800 p-6 sm:p-8 lg:p-10 shadow-2xl overflow-hidden relative"
             >
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-                {/* Visual Imagery */}
+
                 <div className={`lg:col-span-5 ${isEven ? 'lg:order-1' : 'lg:order-2'}`}>
                   <div className="relative rounded-2xl overflow-hidden border border-iron-750 shadow-2xl group">
                     <img
@@ -56,7 +55,6 @@ export const TransformationsPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Case Details */}
                 <div className={`lg:col-span-7 space-y-5 ${isEven ? 'lg:order-2' : 'lg:order-1'}`}>
                   <div>
                     <div className="flex items-center gap-3">
@@ -72,7 +70,6 @@ export const TransformationsPage: React.FC = () => {
                     </h3>
                   </div>
 
-                  {/* Metrics Bar */}
                   <div className="grid grid-cols-3 gap-3 bg-iron-950/80 p-4 rounded-xl border border-iron-800 text-center">
                     <div>
                       <span className="text-[10px] uppercase font-bold text-slate-500 block">Starting → Ending</span>
@@ -88,7 +85,6 @@ export const TransformationsPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Story */}
                   <div className="space-y-2">
                     <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">The Journey & Challenge:</h4>
                     <p className="text-sm text-slate-300 leading-relaxed">
@@ -96,7 +92,6 @@ export const TransformationsPage: React.FC = () => {
                     </p>
                   </div>
 
-                  {/* Quote */}
                   <div className="relative bg-iron-950/60 p-4 rounded-xl border-l-4 border-gold-500">
                     <Quote className="w-5 h-5 text-gold-500/40 absolute top-2 right-2" />
                     <p className="text-xs sm:text-sm text-slate-200 italic">
@@ -104,7 +99,6 @@ export const TransformationsPage: React.FC = () => {
                     </p>
                   </div>
 
-                  {/* Coach & Program */}
                   <div className="pt-2 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-400 border-t border-iron-850">
                     <div>
                       <span>Program: </span>
@@ -122,7 +116,6 @@ export const TransformationsPage: React.FC = () => {
         })}
       </div>
 
-      {/* Testimonials Section */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         <SectionHeading
           badge="Verified Members"
@@ -173,7 +166,6 @@ export const TransformationsPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Start Transformation CTA */}
       <div className="max-w-4xl mx-auto px-4 text-center">
         <div className="glass-card p-8 sm:p-12 rounded-3xl border border-gold-500/30 text-center space-y-6">
           <div className="w-12 h-12 rounded-2xl bg-gold-500/20 border border-gold-500/40 flex items-center justify-center mx-auto text-gold-400">

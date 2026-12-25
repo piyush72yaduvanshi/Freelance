@@ -39,10 +39,9 @@ export const MaterialCard: React.FC<MaterialCardProps> = ({ resource }) => {
 
   return (
     <div className="bg-white rounded-2xl border border-slate-200 shadow-card hover:shadow-card-hover transition-all duration-300 overflow-hidden flex flex-col justify-between group">
-      
-      {/* Top Header */}
+
       <div className="p-5 sm:p-6 pb-4">
-        
+
         <div className="flex items-center justify-between gap-2 mb-3">
           <span className="inline-flex items-center px-2.5 py-0.5 rounded text-[11px] font-extrabold uppercase tracking-wider bg-blue-50 text-brand-primary border border-blue-200">
             {resource.category}
@@ -60,7 +59,6 @@ export const MaterialCard: React.FC<MaterialCardProps> = ({ resource }) => {
           {resource.description}
         </p>
 
-        {/* Metadata stats */}
         <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-600">
           <div className="flex items-center gap-1.5 font-semibold text-slate-900">
             <FileText className="w-4 h-4 text-brand-primary" />
@@ -74,7 +72,6 @@ export const MaterialCard: React.FC<MaterialCardProps> = ({ resource }) => {
           </span>
         </div>
 
-        {/* Tags */}
         <div className="mt-3 flex flex-wrap gap-1">
           {resource.tags.map((t, idx) => (
             <span key={idx} className="text-[10px] bg-slate-100 text-slate-600 px-2 py-0.5 rounded">
@@ -85,7 +82,6 @@ export const MaterialCard: React.FC<MaterialCardProps> = ({ resource }) => {
 
       </div>
 
-      {/* Download Progress Bar & Button */}
       <div className="p-4 bg-slate-50 border-t border-slate-100 flex flex-col gap-2">
         {downloading && (
           <div className="w-full bg-slate-200 rounded-full h-1.5 overflow-hidden">

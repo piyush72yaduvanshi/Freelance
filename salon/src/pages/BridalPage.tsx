@@ -69,7 +69,7 @@ export const BridalPage: React.FC = () => {
   return (
     <div className="py-12 sm:py-16 lg:py-24 bg-noir-950 min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Editorial Hero */}
+
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-[0.2em] mb-4">
             <Crown className="w-4 h-4 text-gold-400" />
@@ -106,7 +106,6 @@ export const BridalPage: React.FC = () => {
           </div>
         </div>
 
-        {/* 4 Dedicated Bridal Pillars */}
         <div className="space-y-16 mb-24">
           {bridalPillars.map((pillar, idx) => (
             <div
@@ -115,7 +114,7 @@ export const BridalPage: React.FC = () => {
                 idx % 2 === 1 ? 'lg:flex-row-reverse' : ''
               }`}
             >
-              {/* Image Col (5 cols) */}
+
               <div className={`lg:col-span-5 ${idx % 2 === 1 ? 'lg:order-2' : ''}`}>
                 <div className="relative h-80 sm:h-96 rounded-2xl overflow-hidden border border-gold-500/30 shadow-2xl group">
                   <img
@@ -132,7 +131,6 @@ export const BridalPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Text Info Col (7 cols) */}
               <div className={`lg:col-span-7 space-y-5 ${idx % 2 === 1 ? 'lg:order-1' : ''}`}>
                 <span className="text-xs uppercase font-semibold tracking-[0.2em] text-gold-400 block">
                   Category {idx + 1} of 4
@@ -168,7 +166,6 @@ export const BridalPage: React.FC = () => {
           ))}
         </div>
 
-        {/* Private Bridal Vanity Suite Highlight */}
         <div className="bg-gradient-to-r from-noir-900 via-noir-850 to-noir-900 border-2 border-gold-400/40 rounded-3xl p-8 sm:p-12 shadow-2xl mb-20 relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-4">

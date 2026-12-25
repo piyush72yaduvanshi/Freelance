@@ -12,11 +12,11 @@ export const CourseDetailModal: React.FC = () => {
 
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6 animate-fadeIn">
-      <div 
+      <div
         className="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[90vh] flex flex-col overflow-hidden border border-slate-200 relative"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Modal Header */}
+
         <div className="bg-slate-900 text-white p-5 sm:p-6 relative shrink-0">
           <button
             onClick={closeCourseDetailModal}
@@ -25,7 +25,7 @@ export const CourseDetailModal: React.FC = () => {
           >
             <X className="w-5 h-5" />
           </button>
-          
+
           <div className="flex items-center gap-2 mb-2">
             <span className="text-[11px] font-extrabold uppercase tracking-wider bg-brand-primary/20 text-brand-sky px-2.5 py-0.5 rounded border border-brand-primary/30">
               {course.category}
@@ -43,10 +43,8 @@ export const CourseDetailModal: React.FC = () => {
           </p>
         </div>
 
-        {/* Scrollable Content */}
         <div className="p-5 sm:p-6 overflow-y-auto space-y-6">
-          
-          {/* Quick Metrics Bar */}
+
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200 text-xs">
             <div>
               <span className="text-slate-500 block text-[11px]">Duration</span>
@@ -62,7 +60,6 @@ export const CourseDetailModal: React.FC = () => {
             </div>
           </div>
 
-          {/* Syllabus Breakdown */}
           <div>
             <h4 className="text-sm font-extrabold text-slate-900 font-display uppercase tracking-wider mb-3 flex items-center gap-2">
               <BookOpen className="w-4 h-4 text-brand-primary" />
@@ -89,7 +86,6 @@ export const CourseDetailModal: React.FC = () => {
             </div>
           </div>
 
-          {/* What's Included */}
           <div>
             <h4 className="text-sm font-extrabold text-slate-900 font-display uppercase tracking-wider mb-3 flex items-center gap-2">
               <Award className="w-4 h-4 text-amber-500" />
@@ -105,7 +101,6 @@ export const CourseDetailModal: React.FC = () => {
             </div>
           </div>
 
-          {/* Fee & Scholarship Notes */}
           <div className="bg-blue-50/70 border border-blue-200 rounded-xl p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
             <div>
               <p className="text-xs text-blue-900 font-bold">Total Course Investment</p>
@@ -123,7 +118,6 @@ export const CourseDetailModal: React.FC = () => {
 
         </div>
 
-        {/* Footer Actions */}
         <div className="p-4 sm:p-5 bg-slate-50 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-end gap-3 shrink-0">
           <button
             onClick={closeCourseDetailModal}

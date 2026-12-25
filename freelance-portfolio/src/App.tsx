@@ -91,7 +91,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#09090B] text-zinc-100 overflow-x-hidden">
-      {/* Header */}
+
       <header className="sticky top-0 z-40 bg-[#09090B]/90 backdrop-blur border-b border-zinc-800/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
           <a href="#top" className="flex items-center gap-2.5 font-extrabold text-lg tracking-tight">
@@ -117,7 +117,6 @@ export default function App() {
         </div>
       </header>
 
-      {/* Hero */}
       <section id="top" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-16 text-center space-y-7">
         <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 text-amber-400 text-xs font-bold uppercase tracking-widest">
           <Sparkles className="w-3.5 h-3.5" /> Freelance Web Developer Portfolio
@@ -138,7 +137,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Demo Showcase */}
       <section id="demos" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
           <div>
@@ -201,7 +199,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Services */}
       <section id="services" className="bg-zinc-900/50 border-y border-zinc-800/80 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-12">
@@ -225,7 +222,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Why Choose Me */}
       <section id="why" className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center space-y-10">
         <h2 className="text-3xl sm:text-4xl font-extrabold">Why Local Businesses Choose Me</h2>
         <div className="grid sm:grid-cols-3 gap-6 text-left">
@@ -243,7 +239,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Contact */}
       <section id="contact" className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
         <div className="rounded-3xl bg-zinc-900 border border-zinc-800 p-8 sm:p-10 space-y-6">
           <div className="text-center space-y-2">

@@ -19,10 +19,10 @@ export const LocationHoursSection: React.FC = () => {
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 my-12 items-stretch">
-          {/* Info Details (5 cols) */}
+
           <div className="lg:col-span-5 bg-noir-950 border border-gold-500/30 rounded-2xl p-6 sm:p-8 flex flex-col justify-between space-y-6 shadow-2xl">
             <div className="space-y-6">
-              {/* Address */}
+
               <div className="flex items-start gap-3.5">
                 <div className="w-10 h-10 rounded-full bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 flex-shrink-0 mt-0.5">
                   <MapPin className="w-5 h-5" />
@@ -50,7 +50,6 @@ export const LocationHoursSection: React.FC = () => {
                 </div>
               </div>
 
-              {/* Opening Hours */}
               <div className="flex items-start gap-3.5 pt-4 border-t border-noir-850">
                 <div className="w-10 h-10 rounded-full bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 flex-shrink-0 mt-0.5">
                   <Clock className="w-5 h-5" />
@@ -72,7 +71,6 @@ export const LocationHoursSection: React.FC = () => {
                 </div>
               </div>
 
-              {/* Amenities */}
               <div className="pt-4 border-t border-noir-850">
                 <h5 className="text-xs uppercase font-semibold tracking-wider text-gold-400 mb-3">
                   Guest Amenities
@@ -98,7 +96,6 @@ export const LocationHoursSection: React.FC = () => {
               </div>
             </div>
 
-            {/* Quick Action CTAs */}
             <div className="pt-6 border-t border-noir-850 space-y-3">
               <Button
                 variant="gold"
@@ -131,7 +128,6 @@ export const LocationHoursSection: React.FC = () => {
             </div>
           </div>
 
-          {/* Interactive Map (7 cols) */}
           <div className="lg:col-span-7 rounded-2xl overflow-hidden border border-gold-500/30 shadow-2xl relative min-h-[380px] lg:min-h-full bg-noir-950">
             <iframe
               src={BUSINESS_CONFIG.address.embedMapUrl}

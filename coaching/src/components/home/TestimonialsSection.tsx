@@ -7,7 +7,7 @@ export const TestimonialsSection: React.FC = () => {
   return (
     <section className="py-16 sm:py-24 bg-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         <SectionHeading
           badge="Verified Student Experiences"
           title="From Basic Fundamentals to Central Ministry Posts"
@@ -21,7 +21,7 @@ export const TestimonialsSection: React.FC = () => {
               className="bg-slate-50 border border-slate-200/80 rounded-2xl p-6 sm:p-8 flex flex-col justify-between hover:border-brand-primary/40 hover:shadow-card transition-all duration-300 relative group"
             >
               <div>
-                {/* Rating Stars & Batch Badge */}
+
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center gap-1">
                     {[...Array(test.rating)].map((_, i) => (
@@ -33,13 +33,11 @@ export const TestimonialsSection: React.FC = () => {
                   </span>
                 </div>
 
-                {/* Quote */}
                 <p className="text-slate-700 text-xs sm:text-sm leading-relaxed italic relative">
                   "{test.quote}"
                 </p>
               </div>
 
-              {/* Author Info */}
               <div className="mt-6 pt-4 border-t border-slate-200 flex items-center gap-3.5">
                 <img
                   src={test.photoUrl}

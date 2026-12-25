@@ -7,7 +7,6 @@
   }
 }
 
-/* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
@@ -26,7 +25,6 @@
   background: #94a3b8;
 }
 
-/* Utilities */
 .glass-effect {
   background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(12px);

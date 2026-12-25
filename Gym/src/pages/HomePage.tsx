@@ -11,19 +11,15 @@ export const HomePage: React.FC = () => {
 
   return (
     <div>
-      {/* 1. Hero Section with Headline, Tagline, Dual CTA & Powerful Stats */}
+
       <Hero onOpenTrialModal={() => onOpenTrialModal()} />
 
-      {/* 2. Core Disciplines Grid */}
       <QuickProgramsSection onOpenTrialModal={onOpenTrialModal} />
 
-      {/* 3. The Iron District Athletic Standards */}
       <WhyChooseUs />
 
-      {/* 4. Real Jhansi Transformations Teaser */}
       <TransformationsPreview />
 
-      {/* 5. Bottom Motivational CTA Banner */}
       <MotivationCTA onOpenTrialModal={() => onOpenTrialModal()} />
     </div>
   );

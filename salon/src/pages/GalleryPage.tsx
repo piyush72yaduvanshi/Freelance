@@ -32,7 +32,7 @@ export const GalleryPage: React.FC = () => {
   return (
     <div className="py-12 sm:py-16 lg:py-24 bg-noir-950 min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
+
         <div className="text-center max-w-3xl mx-auto mb-14">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-[0.2em] mb-4">
             <Sparkles className="w-3.5 h-3.5 text-gold-400" />
@@ -49,7 +49,6 @@ export const GalleryPage: React.FC = () => {
           </p>
         </div>
 
-        {/* Category Filters */}
         <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12">
           {categories.map((cat) => (
             <button
@@ -66,14 +65,13 @@ export const GalleryPage: React.FC = () => {
           ))}
         </div>
 
-        {/* Gallery Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {filteredItems.map((item: GalleryItem) => (
             <div
               key={item.id}
               className="group bg-noir-900 border border-noir-800 hover:border-gold-500/40 rounded-xl overflow-hidden transition-all duration-500 hover:-translate-y-1.5 hover:shadow-2xl flex flex-col justify-between"
             >
-              {/* Image Preview Container */}
+
               <div
                 className="relative h-72 w-full overflow-hidden cursor-pointer bg-noir-950"
                 onClick={() => setActiveLightboxItem(item)}
@@ -115,7 +113,6 @@ export const GalleryPage: React.FC = () => {
                   </div>
                 )}
 
-                {/* Hover Overlay */}
                 <div className="absolute inset-0 bg-noir-950/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-2 pointer-events-none">
                   <span className="px-4 py-2 bg-noir-900/90 border border-gold-400 text-gold-300 text-xs font-semibold uppercase tracking-wider rounded flex items-center gap-1.5 shadow-xl">
                     <Eye className="w-4 h-4" />
@@ -130,7 +127,6 @@ export const GalleryPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Card Meta */}
               <div className="p-6 space-y-3">
                 <h3 className="font-serif text-xl text-ivory-50 group-hover:text-gold-200 transition-colors leading-snug">
                   {item.title}
@@ -161,7 +157,6 @@ export const GalleryPage: React.FC = () => {
           ))}
         </div>
 
-        {/* Lightbox Modal */}
         {activeLightboxItem && (
           <div
             className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-noir-950/90 backdrop-blur-md"

@@ -6,7 +6,7 @@ import { Star, Quote, CheckCircle2, Sparkles } from 'lucide-react';
 export const TestimonialsSection: React.FC = () => {
   return (
     <section className="py-20 lg:py-28 bg-noir-950 relative overflow-hidden">
-      {/* Background Ornament Glow */}
+
       <div className="absolute top-1/3 right-10 w-96 h-96 bg-gold-500/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -16,7 +16,6 @@ export const TestimonialsSection: React.FC = () => {
           subtitle="Read verified reviews from discerning brides, professionals, and families in Civil Lines, Cantt, and across Jhansi."
         />
 
-        {/* Testimonials Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 my-12">
           {TESTIMONIALS_DATA.map((t) => (
             <div
@@ -26,7 +25,7 @@ export const TestimonialsSection: React.FC = () => {
               <Quote className="w-10 h-10 text-gold-500/20 absolute top-6 right-6 group-hover:text-gold-500/40 transition-colors" />
 
               <div>
-                {/* Rating */}
+
                 <div className="flex items-center gap-1 mb-4">
                   {[...Array(t.rating)].map((_, i) => (
                     <Star key={i} className="w-4 h-4 fill-gold-400 text-gold-400" />
@@ -34,13 +33,11 @@ export const TestimonialsSection: React.FC = () => {
                   <span className="text-xs text-gold-300 font-semibold ml-2">5.0 / 5.0</span>
                 </div>
 
-                {/* Review text */}
                 <p className="text-sm sm:text-base text-ivory-200/90 font-light leading-relaxed mb-6 italic">
                   "{t.review}"
                 </p>
               </div>
 
-              {/* Author Footer */}
               <div className="pt-4 border-t border-noir-800 flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <img
@@ -70,7 +67,6 @@ export const TestimonialsSection: React.FC = () => {
           ))}
         </div>
 
-        {/* Aggregate Banner */}
         <div className="bg-gradient-to-r from-noir-900 via-noir-850 to-noir-900 border border-gold-500/30 rounded-xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div className="flex items-center gap-3">
             <div className="w-12 h-12 rounded-full bg-gold-500/10 border border-gold-500/40 flex items-center justify-center text-gold-400">

@@ -10,7 +10,7 @@ export const TrainersPage: React.FC = () => {
 
   return (
     <div className="py-12 lg:py-16 space-y-16">
-      {/* Page Header */}
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Elite Coaching Panel"
@@ -20,7 +20,6 @@ export const TrainersPage: React.FC = () => {
         />
       </div>
 
-      {/* Trainers Grid */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         {TRAINERS_DATA.map((trainer, index) => {
           const isEven = index % 2 === 0;
@@ -31,7 +30,7 @@ export const TrainersPage: React.FC = () => {
               className="rounded-3xl bg-iron-900/60 border border-iron-800 p-6 sm:p-8 lg:p-10 shadow-2xl overflow-hidden relative"
             >
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-                {/* Trainer Portrait */}
+
                 <div className={`lg:col-span-4 ${isEven ? 'lg:order-1' : 'lg:order-2'}`}>
                   <div className="relative rounded-2xl overflow-hidden border border-iron-750 shadow-2xl group">
                     <img
@@ -57,7 +56,6 @@ export const TrainersPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Trainer Info */}
                 <div className={`lg:col-span-8 space-y-5 ${isEven ? 'lg:order-2' : 'lg:order-1'}`}>
                   <div className="space-y-1">
                     <div className="flex items-center gap-2">
@@ -70,12 +68,10 @@ export const TrainersPage: React.FC = () => {
                     </h3>
                   </div>
 
-                  {/* Bio */}
                   <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
                     {trainer.bio}
                   </p>
 
-                  {/* Certifications Badges */}
                   <div className="space-y-2">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
                       <ShieldCheck className="w-3.5 h-3.5 text-gold-400" />
@@ -94,7 +90,6 @@ export const TrainersPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Specializations */}
                   <div className="space-y-2">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
                       Core Specializations:
@@ -111,7 +106,6 @@ export const TrainersPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Key Achievements */}
                   <div className="space-y-1.5 pt-1">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
                       <Trophy className="w-3.5 h-3.5 text-crimson-500" />
@@ -127,7 +121,6 @@ export const TrainersPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Action Buttons */}
                   <div className="pt-4 flex flex-wrap items-center gap-3">
                     <a
                       href={getTrainerWhatsAppUrl(trainer.name, trainer.specialization[0])}

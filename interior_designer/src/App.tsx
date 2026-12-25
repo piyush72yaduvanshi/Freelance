@@ -29,7 +29,6 @@ export default function App() {
         DEMO SHOWCASE: Kala & Form Studio — Bespoke Architecture & Interiors | Jhansi
       </div>
 
-      {/* Navbar */}
       <header className="sticky top-0 z-40 bg-[#F5F3EE]/95 backdrop-blur-md border-b border-[#E1DCD1]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
           <a href="#top" className="flex items-center gap-2.5">
@@ -57,7 +56,6 @@ export default function App() {
         )}
       </header>
 
-      {/* Hero */}
       <section id="top" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20 lg:pt-20">
         <div className="grid lg:grid-cols-12 gap-12 items-end">
           <div className="lg:col-span-7 space-y-7">
@@ -92,7 +90,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Portfolio */}
       <section id="portfolio" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-[#E1DCD1]">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div>
@@ -130,7 +127,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Interactive Before / After Slider */}
       <section id="before-after" className="bg-[#1C1B19] text-[#F5F3EE] py-20">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="text-center space-y-2">
@@ -165,7 +161,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Services */}
       <section id="services" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <p className="text-xs uppercase tracking-[0.24em] text-[#7C6F5B] font-semibold mb-2">Disciplines</p>
@@ -187,7 +182,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Process */}
       <section id="process" className="bg-[#ECE8E0] py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-12">
@@ -206,7 +200,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Team */}
       <section id="team" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="mb-12 text-center">
           <p className="text-xs uppercase tracking-[0.24em] text-[#7C6F5B] font-semibold mb-2">Leadership</p>
@@ -225,7 +218,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Contact */}
       <section id="contact" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
         <div className="grid lg:grid-cols-12 rounded-[2rem] overflow-hidden bg-white border border-[#E1DCD1]">
           <div className="lg:col-span-5 bg-[#1C1B19] text-[#F5F3EE] p-8 sm:p-10 space-y-6">
@@ -271,7 +263,6 @@ export default function App() {
         <p>© {new Date().getFullYear()} Kala &amp; Form Studio — Interior Design Portfolio Demo. Fictional projects &amp; contacts.</p>
       </footer>
 
-      {/* Project Modal */}
       {activeProject && (
         <div className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4" onClick={() => setActiveProject(null)}>
           <div className="bg-[#F5F3EE] rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl" onClick={(e) => e.stopPropagation()}>

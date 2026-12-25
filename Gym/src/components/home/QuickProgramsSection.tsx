@@ -30,14 +30,13 @@ export const QuickProgramsSection: React.FC<QuickProgramsSectionProps> = ({ onOp
           </Link>
         </div>
 
-        {/* 6 Programs Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {PROGRAMS_DATA.map((program) => (
             <div
               key={program.id}
               className="group relative rounded-2xl overflow-hidden bg-iron-950 border border-iron-800 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between shadow-xl"
             >
-              {/* Image Container with overlay */}
+
               <div className="relative h-56 overflow-hidden">
                 <img
                   src={program.image}
@@ -46,7 +45,6 @@ export const QuickProgramsSection: React.FC<QuickProgramsSectionProps> = ({ onOp
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-iron-950 via-iron-950/50 to-transparent" />
 
-                {/* Badge */}
                 <div className="absolute top-3 left-3 bg-iron-950/80 backdrop-blur-md border border-white/10 px-2.5 py-1 rounded-md text-[10px] font-extrabold uppercase tracking-widest text-gold-400">
                   {program.tag}
                 </div>
@@ -57,7 +55,6 @@ export const QuickProgramsSection: React.FC<QuickProgramsSectionProps> = ({ onOp
                 </div>
               </div>
 
-              {/* Card Body */}
               <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
                   <h3 className="font-display text-2xl font-bold uppercase text-white group-hover:text-gold-400 transition-colors">
@@ -71,13 +68,11 @@ export const QuickProgramsSection: React.FC<QuickProgramsSectionProps> = ({ onOp
                   </p>
                 </div>
 
-                {/* Highlights */}
                 <div className="pt-3 border-t border-iron-850 flex items-center justify-between text-xs text-slate-400">
                   <span>Coach: <strong className="text-white font-medium">{program.trainerName}</strong></span>
                   <span className="text-slate-500">{program.duration}</span>
                 </div>
 
-                {/* Card Action Buttons */}
                 <div className="pt-2 flex items-center gap-2">
                   <button
                     onClick={() => onOpenTrialModal(program.title)}

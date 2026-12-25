@@ -11,7 +11,7 @@ export const ProgramsPage: React.FC = () => {
 
   return (
     <div className="py-12 lg:py-16 space-y-16">
-      {/* Header Banner */}
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Training Disciplines"
@@ -21,7 +21,6 @@ export const ProgramsPage: React.FC = () => {
         />
       </div>
 
-      {/* Programs List */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         {PROGRAMS_DATA.map((program, index) => {
           const isEven = index % 2 === 0;
@@ -32,7 +31,7 @@ export const ProgramsPage: React.FC = () => {
               id={program.slug}
               className="scroll-mt-24 rounded-3xl bg-iron-900/60 border border-iron-800 p-6 sm:p-8 lg:p-10 shadow-2xl overflow-hidden relative"
             >
-              {/* Background ambient glow */}
+
               <div
                 className={`absolute top-0 ${
                   isEven ? 'right-0' : 'left-0'
@@ -40,7 +39,7 @@ export const ProgramsPage: React.FC = () => {
               />
 
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-                {/* Image Column */}
+
                 <div
                   className={`lg:col-span-5 ${
                     isEven ? 'lg:order-1' : 'lg:order-2'
@@ -71,7 +70,6 @@ export const ProgramsPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Content Column */}
                 <div
                   className={`lg:col-span-7 space-y-5 ${
                     isEven ? 'lg:order-2' : 'lg:order-1'
@@ -101,7 +99,6 @@ export const ProgramsPage: React.FC = () => {
                     {program.fullDescription}
                   </p>
 
-                  {/* Bulleted Benefits */}
                   <div className="space-y-2 pt-1">
                     <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
                       <Target className="w-3.5 h-3.5 text-gold-400" />
@@ -117,7 +114,6 @@ export const ProgramsPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Target Muscles */}
                   <div className="pt-2 flex flex-wrap items-center gap-2">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
                       Target Focus:
@@ -132,7 +128,6 @@ export const ProgramsPage: React.FC = () => {
                     ))}
                   </div>
 
-                  {/* Schedule */}
                   <div className="bg-iron-950/80 p-3 rounded-xl border border-iron-800/80 text-xs text-slate-300 flex items-start gap-2">
                     <Clock className="w-4 h-4 text-gold-400 shrink-0 mt-0.5" />
                     <div>
@@ -141,7 +136,6 @@ export const ProgramsPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Action CTA */}
                   <div className="pt-2">
                     <button
                       onClick={() => onOpenTrialModal(program.title)}
@@ -158,12 +152,10 @@ export const ProgramsPage: React.FC = () => {
         })}
       </div>
 
-      {/* Weekly Class Schedule */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
         <ClassSchedule />
       </div>
 
-      {/* Interactive BMI Calculator */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
         <BMICalculator onBookTrial={onOpenTrialModal} />
       </div>

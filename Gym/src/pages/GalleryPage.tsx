@@ -26,7 +26,7 @@ export const GalleryPage: React.FC = () => {
 
   return (
     <div className="py-12 lg:py-16 space-y-16">
-      {/* Page Header */}
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
         <SectionHeading
           badge="12,000 sq.ft Athletic Arena"
@@ -35,7 +35,6 @@ export const GalleryPage: React.FC = () => {
           subtitle="Explore our Olympic platforms, calibrated plate stations, curved sprint treadmills, and eucalyptus hydro steam recovery suites."
         />
 
-        {/* Category Filters */}
         <div className="flex flex-wrap items-center justify-center gap-2">
           {categories.map((cat) => (
             <button
@@ -53,7 +52,6 @@ export const GalleryPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Gallery Grid */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredItems.map((item) => (
@@ -69,7 +67,6 @@ export const GalleryPage: React.FC = () => {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-iron-950 via-iron-950/40 to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />
 
-              {/* Tag */}
               <div className="absolute top-4 left-4 bg-iron-950/80 backdrop-blur-md px-2.5 py-1 rounded-md text-[10px] font-extrabold uppercase tracking-wider text-gold-400 border border-white/10">
                 {item.categoryLabel}
               </div>
@@ -78,7 +75,6 @@ export const GalleryPage: React.FC = () => {
                 <Maximize2 className="w-4 h-4" />
               </div>
 
-              {/* Description Content */}
               <div className="absolute bottom-4 left-4 right-4 space-y-1">
                 <h3 className="font-display text-xl font-bold uppercase text-white tracking-wide group-hover:text-gold-400 transition-colors">
                   {item.title}
@@ -92,7 +88,6 @@ export const GalleryPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Lightbox Modal */}
       {activeItem && (
         <div className="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 animate-fadeIn">
           <div className="relative max-w-4xl w-full bg-iron-900 border border-iron-750 rounded-2xl overflow-hidden shadow-2xl">
@@ -140,7 +135,6 @@ export const GalleryPage: React.FC = () => {
         </div>
       )}
 
-      {/* Facility Visit CTA */}
       <div className="max-w-4xl mx-auto px-4 text-center">
         <div className="glass-card p-8 sm:p-10 rounded-3xl border border-iron-800 text-center space-y-4">
           <div className="flex items-center justify-center gap-2 text-gold-400 text-xs font-bold uppercase tracking-wider">

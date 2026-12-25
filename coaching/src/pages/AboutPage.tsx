@@ -1,11 +1,11 @@
 import React, { useEffect } from 'react';
 import { SectionHeading } from '../components/common/SectionHeading';
-import { 
-  GraduationCap, 
-  ShieldCheck, 
-  Library, 
-  CheckCircle2, 
-  Sparkles, 
+import {
+  GraduationCap,
+  ShieldCheck,
+  Library,
+  CheckCircle2,
+  Sparkles,
   Target
 } from 'lucide-react';
 import { useModal } from '../context/ModalContext';
@@ -28,8 +28,7 @@ export const AboutPage: React.FC = () => {
   return (
     <div className="py-10 sm:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Title */}
+
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-brand-primary border border-blue-200 uppercase tracking-wider mb-3">
             <GraduationCap className="w-3.5 h-3.5 text-brand-primary" />
@@ -43,7 +42,6 @@ export const AboutPage: React.FC = () => {
           </p>
         </div>
 
-        {/* Core Narrative / Origin Story */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-20">
           <div className="lg:col-span-7 space-y-4 text-slate-700 text-sm sm:text-base leading-relaxed">
             <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-slate-900 leading-tight">
@@ -108,7 +106,6 @@ export const AboutPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Infrastructure Highlights */}
         <div className="mb-20">
           <SectionHeading
             badge="World-Class Infrastructure in Jhansi"
@@ -155,7 +152,6 @@ export const AboutPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Historical Timeline */}
         <div className="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-10 mb-16">
           <h3 className="text-xl sm:text-2xl font-black font-display text-slate-900 mb-8 text-center">
             Our Journey Over the Last 12 Years
@@ -177,7 +173,6 @@ export const AboutPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Campus Location Cues */}
         <div className="text-center">
           <p className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Visit Us In Person</p>
           <p className="text-base sm:text-lg font-bold text-slate-800">

@@ -3,7 +3,7 @@ export interface Property {
   title: string;
   listingType: 'Buy' | 'Rent';
   propertyType: 'Apartment' | 'Villa' | 'Commercial' | 'Plot';
-  price: number; // INR total for Buy, INR/month for Rent
+  price: number;
   priceLabel: string;
   location: string;
   areaSqFt: number;

@@ -14,8 +14,7 @@ export const ContactPage: React.FC = () => {
   return (
     <div className="py-10 sm:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Header */}
+
         <div className="text-center max-w-3xl mx-auto mb-12">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-brand-primary border border-blue-200 uppercase tracking-wider mb-3">
             <MapPin className="w-3.5 h-3.5 text-brand-primary" />
@@ -29,7 +28,6 @@ export const ContactPage: React.FC = () => {
           </p>
         </div>
 
-        {/* Quick Contact Ribbon */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12">
           <a
             href={`tel:${ACADEMY_CONFIG.contact.phoneCall}`}
@@ -70,15 +68,12 @@ export const ContactPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Form and Locations Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-          
-          {/* Left: Lead Capture Form (7 cols) */}
+
           <div className="lg:col-span-7">
             <CounsellingForm />
           </div>
 
-          {/* Right: Jhansi Campus Branches (5 cols) */}
           <div className="lg:col-span-5">
             <div className="mb-4">
               <h3 className="text-xl font-extrabold font-display text-slate-900">

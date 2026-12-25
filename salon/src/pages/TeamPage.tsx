@@ -17,7 +17,7 @@ export const TeamPage: React.FC = () => {
   return (
     <div className="py-12 sm:py-16 lg:py-24 bg-noir-950 min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
+
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-[0.2em] mb-4">
             <GraduationCap className="w-4 h-4 text-gold-400" />
@@ -34,14 +34,12 @@ export const TeamPage: React.FC = () => {
           </p>
         </div>
 
-        {/* Team Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
           {TEAM_DATA.map((member: TeamMember) => (
             <TeamCard key={member.id} member={member} />
           ))}
         </div>
 
-        {/* Credentials & Standards Banner */}
         <div className="bg-noir-900 border border-gold-500/30 rounded-3xl p-8 sm:p-12 mb-12 shadow-2xl">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <span className="text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold block mb-2">

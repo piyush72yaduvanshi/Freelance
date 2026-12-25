@@ -9,7 +9,7 @@ export const HeroSection: React.FC = () => {
 
   return (
     <section className="relative min-h-[90vh] lg:min-h-[94vh] flex items-center justify-center overflow-hidden bg-noir-950">
-      {/* Background Editorial Visual with Deep Gradient Mask */}
+
       <div className="absolute inset-0 z-0">
         <img
           src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=2000&q=85"
@@ -18,21 +18,20 @@ export const HeroSection: React.FC = () => {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-noir-950 via-noir-950/80 to-noir-950/60" />
         <div className="absolute inset-0 bg-gradient-to-r from-noir-950 via-noir-950/70 to-transparent" />
-        {/* Soft Gold Radial Glow */}
+
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-gold-500/10 rounded-full blur-[140px] pointer-events-none" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          {/* Main Hero Content (Left 8 cols) */}
+
           <div className="lg:col-span-8 text-left space-y-6">
-            {/* Eyebrow Pill */}
+
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-[0.2em]">
               <Sparkles className="w-3.5 h-3.5 text-gold-400" />
               <span>Civil Lines • Jhansi’s Premier Luxury Unisex Atelier</span>
             </div>
 
-            {/* Main Headline */}
             <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal text-ivory-50 tracking-tight leading-[1.08]">
               Modern Beauty. <br />
               <span className="text-gold-gradient italic font-serif">
@@ -40,12 +39,10 @@ export const HeroSection: React.FC = () => {
               </span>
             </h1>
 
-            {/* Tagline & Subtitle */}
             <p className="text-lg sm:text-xl text-ivory-200/90 font-light max-w-2xl leading-relaxed">
               Step into an enclave of Parisian craftsmanship in Jhansi. Tailored precision hair design, hand-painted balayage, clinical hydra-facials, and royal Bundelkhand bridal transformations.
             </p>
 
-            {/* CTAs */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
               <Button
                 variant="gold"
@@ -68,7 +65,6 @@ export const HeroSection: React.FC = () => {
               </Link>
             </div>
 
-            {/* Trust Badges Bar */}
             <div className="pt-8 border-t border-noir-800/80 flex flex-wrap items-center gap-6 text-xs text-ivory-400">
               <div className="flex items-center gap-2">
                 <div className="flex text-gold-400">
@@ -91,10 +87,9 @@ export const HeroSection: React.FC = () => {
             </div>
           </div>
 
-          {/* Right Floating Editorial Card (4 cols) */}
           <div className="hidden lg:block lg:col-span-4">
             <div className="relative group">
-              {/* Outer Glow */}
+
               <div className="absolute -inset-1 bg-gradient-to-r from-gold-500/30 to-amber-600/30 rounded-2xl blur-xl opacity-70 group-hover:opacity-100 transition duration-1000" />
 
               <div className="relative bg-noir-900/90 border border-gold-500/30 p-6 rounded-xl backdrop-blur-xl shadow-2xl space-y-5">

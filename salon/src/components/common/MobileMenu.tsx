@@ -24,16 +24,15 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose, links }
 
   return (
     <div className="fixed inset-0 z-50 xl:hidden">
-      {/* Overlay */}
-      <div 
+
+      <div
         className="fixed inset-0 bg-noir-950/80 backdrop-blur-md transition-opacity"
         onClick={onClose}
       />
 
-      {/* Menu Panel */}
       <div className="fixed inset-y-0 right-0 max-w-xs w-full bg-noir-900 border-l border-gold-500/30 p-6 flex flex-col justify-between shadow-2xl overflow-y-auto z-10">
         <div>
-          {/* Header */}
+
           <div className="flex items-center justify-between pb-6 border-b border-noir-800">
             <div className="flex items-center gap-2">
               <span className="text-gold-400 text-lg">✦</span>
@@ -50,7 +49,6 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose, links }
             </button>
           </div>
 
-          {/* Links */}
           <nav className="py-6 space-y-1">
             {links.map((link) => {
               const isActive = location.pathname === link.path;
@@ -71,7 +69,6 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose, links }
           </nav>
         </div>
 
-        {/* Bottom Contact & Quick Book */}
         <div className="pt-6 border-t border-noir-800 space-y-4">
           <Button
             variant="gold"

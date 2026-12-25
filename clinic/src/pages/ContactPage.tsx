@@ -20,7 +20,6 @@ import { useAppointmentModal } from '../context/AppointmentModalContext';
 export const ContactPage: React.FC = () => {
   const { openBookingModal } = useAppointmentModal();
 
-  // Standalone contact form (separate from the modal booking)
   const [formData, setFormData] = useState({
     fullName: '',
     phoneNumber: '',
@@ -53,7 +52,7 @@ export const ContactPage: React.FC = () => {
 
   return (
     <div className="space-y-20 sm:space-y-28 pb-16">
-      {/* Page Hero */}
+
       <section className="bg-gradient-to-br from-brand-50 via-white to-sky-50 pt-10 sm:pt-16 pb-12 sm:pb-16 border-b border-slate-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-50 border border-brand-200 text-brand-800">
@@ -69,10 +68,9 @@ export const ContactPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Quick Contact Cards */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 sm:-mt-12 relative z-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {/* Call */}
+
           <a
             href={getPhoneUrl()}
             className="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-soft hover:shadow-hover hover:border-brand-300 transition-all flex items-start gap-4 group"
@@ -87,7 +85,6 @@ export const ContactPage: React.FC = () => {
             </div>
           </a>
 
-          {/* WhatsApp */}
           <a
             href={getWhatsAppUrl()}
             target="_blank"
@@ -104,7 +101,6 @@ export const ContactPage: React.FC = () => {
             </div>
           </a>
 
-          {/* Emergency */}
           <a
             href={getEmergencyPhoneUrl()}
             className="bg-white p-5 rounded-2xl border border-amber-200 shadow-soft hover:shadow-hover hover:border-amber-400 transition-all flex items-start gap-4 group"
@@ -119,7 +115,6 @@ export const ContactPage: React.FC = () => {
             </div>
           </a>
 
-          {/* Email */}
           <div className="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-soft flex items-start gap-4">
             <div className="w-12 h-12 rounded-xl bg-sky-50 text-sky-700 flex items-center justify-center shrink-0">
               <Mail className="w-5 h-5" />
@@ -133,10 +128,9 @@ export const ContactPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Contact Form + Clinic Details Side-by-Side */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
-          {/* Form */}
+
           <div className="lg:col-span-7">
             <div className="bg-white rounded-3xl border border-slate-200/80 shadow-soft p-6 sm:p-8 space-y-6">
               <div className="space-y-2">
@@ -284,9 +278,8 @@ export const ContactPage: React.FC = () => {
             </div>
           </div>
 
-          {/* Clinic Details Sidebar */}
           <div className="lg:col-span-5 space-y-6">
-            {/* Address */}
+
             <div className="bg-white rounded-2xl border border-slate-200/80 shadow-soft p-6 space-y-4">
               <h3 className="text-lg font-bold text-slate-900 flex items-center gap-2">
                 <MapPin className="w-5 h-5 text-brand-600" />
@@ -312,7 +305,6 @@ export const ContactPage: React.FC = () => {
               </a>
             </div>
 
-            {/* OPD Hours */}
             <div className="bg-white rounded-2xl border border-slate-200/80 shadow-soft p-6 space-y-4">
               <h3 className="text-lg font-bold text-slate-900 flex items-center gap-2">
                 <Clock className="w-5 h-5 text-brand-600" />
@@ -329,7 +321,6 @@ export const ContactPage: React.FC = () => {
               </div>
             </div>
 
-            {/* Quick Action */}
             <div className="bg-gradient-to-br from-brand-600 to-teal-700 p-6 rounded-2xl text-white shadow-lg space-y-3">
               <h3 className="text-base font-bold">Prefer Instant Booking?</h3>
               <p className="text-xs text-teal-100">

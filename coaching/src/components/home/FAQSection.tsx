@@ -14,14 +14,13 @@ export const FAQSection: React.FC = () => {
   return (
     <section className="py-16 sm:py-24 bg-slate-50 relative">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         <SectionHeading
           badge="Frequently Asked Questions"
           title="Got Questions? We Have Honest Answers."
           subtitle="Everything you need to know about our batches, fee structure, demo classes, 200-seat library, and study material in Jhansi."
         />
 
-        {/* Accordion List */}
         <div className="space-y-3.5">
           {FAQS_DATA.map((faq) => {
             const isOpen = openId === faq.id;
@@ -58,7 +57,6 @@ export const FAQSection: React.FC = () => {
           })}
         </div>
 
-        {/* Still have questions prompt */}
         <div className="mt-10 p-5 bg-blue-50/80 rounded-2xl border border-blue-200 text-center flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-left">
             <h4 className="text-sm font-extrabold text-slate-900 font-display">Have a different question or need personalized batch guidance?</h4>

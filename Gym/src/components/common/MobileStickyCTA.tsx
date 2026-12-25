@@ -10,7 +10,7 @@ export const MobileStickyCTA: React.FC<MobileStickyCTAProps> = ({ onOpenTrialMod
   return (
     <div className="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-iron-950/95 backdrop-blur-lg border-t border-iron-800 p-2.5 shadow-[0_-10px_25px_rgba(0,0,0,0.8)]">
       <div className="max-w-md mx-auto grid grid-cols-12 gap-2 items-center">
-        {/* Call Icon Button */}
+
         <a
           href={getPhoneUrl()}
           className="col-span-2 flex flex-col items-center justify-center p-2 rounded-xl bg-iron-900 border border-iron-800 text-slate-300 hover:text-gold-400 active:scale-95 transition-all text-[10px] font-semibold"
@@ -20,7 +20,6 @@ export const MobileStickyCTA: React.FC<MobileStickyCTAProps> = ({ onOpenTrialMod
           <span>Call</span>
         </a>
 
-        {/* WhatsApp Icon Button */}
         <a
           href={getWhatsAppUrl()}
           target="_blank"
@@ -32,7 +31,6 @@ export const MobileStickyCTA: React.FC<MobileStickyCTAProps> = ({ onOpenTrialMod
           <span>Chat</span>
         </a>
 
-        {/* Primary Trial Booking Button */}
         <button
           onClick={onOpenTrialModal}
           className="col-span-8 flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-gradient-to-r from-gold-500 via-amber-500 to-amber-600 text-black font-extrabold uppercase tracking-wider text-xs shadow-[0_0_20px_rgba(245,158,11,0.35)] active:scale-98 transition-all"

@@ -51,7 +51,6 @@ export default function App() {
         DEMO SHOWCASE: PrimeNest Realty — Verified Properties Portfolio | Jhansi &amp; Orchha Corridor
       </div>
 
-      {/* Navbar */}
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
           <a href="#top" className="flex items-center gap-2.5">
@@ -89,7 +88,6 @@ export default function App() {
         )}
       </header>
 
-      {/* Hero with Search Bar */}
       <section id="top" className="relative bg-[#0B1F3A] text-white overflow-hidden">
         <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1800&q=85" alt="Modern luxury home" className="absolute inset-0 w-full h-full object-cover opacity-35" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#0B1F3A] via-[#0B1F3A]/85 to-[#0B1F3A]/40" />
@@ -136,9 +134,8 @@ export default function App() {
         </div>
       </section>
 
-      {/* Listings */}
       <section id="properties" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        {/* Trust Stats Strip */}
+
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-12 -mt-6">
           {[
             ['₹420 Cr+', 'Property Value Closed'],
@@ -204,7 +201,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Agents */}
       <section id="agents" className="bg-[#0B1F3A] text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -227,7 +223,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Contact & Map */}
       <section id="contact" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="grid lg:grid-cols-12 gap-8 bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm">
           <div className="lg:col-span-6 p-8 sm:p-10 space-y-5">
@@ -267,7 +262,6 @@ export default function App() {
         <p>© {new Date().getFullYear()} PrimeNest Realty — Demo Portfolio Website. All listings &amp; prices are fictional samples.</p>
       </footer>
 
-      {/* Property Details Modal with EMI Estimator */}
       {active && (
         <div className="fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4" onClick={() => setActive(null)}>
           <div className="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl" onClick={(e) => e.stopPropagation()}>

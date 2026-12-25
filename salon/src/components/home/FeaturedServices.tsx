@@ -27,7 +27,6 @@ export const FeaturedServices: React.FC = () => {
           subtitle="Precision cuts, multi-tonal balayage, molecular bond repair, and dermatological skin therapies executed with international standards."
         />
 
-        {/* Filter Pills */}
         <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 my-10">
           {[
             { id: 'all', label: 'All Signatures' },
@@ -50,14 +49,12 @@ export const FeaturedServices: React.FC = () => {
           ))}
         </div>
 
-        {/* Service Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {filteredServices.map((service) => (
             <ServiceCard key={service.id} service={service} />
           ))}
         </div>
 
-        {/* View Full Menu CTA */}
         <div className="mt-14 text-center">
           <Link to="/services">
             <Button

@@ -1,12 +1,12 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  ArrowRight, 
-  Sparkles, 
-  Award, 
-  CheckCircle2, 
-  MapPin, 
-  Flame, 
+import {
+  ArrowRight,
+  Sparkles,
+  Award,
+  CheckCircle2,
+  MapPin,
+  Flame,
   Zap,
   Star
 } from 'lucide-react';
@@ -17,14 +17,13 @@ export const HeroSection: React.FC = () => {
 
   return (
     <section className="relative overflow-hidden bg-slate-950 text-white pt-10 sm:pt-14 pb-16 lg:pb-24">
-      {/* Background Glows & Architectural Grids */}
+
       <div className="absolute inset-0 mesh-gradient opacity-90 pointer-events-none" />
       <div className="absolute top-0 right-0 w-96 h-96 bg-brand-primary/20 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
-      
+
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Top Floating Highlight Pill */}
+
         <div className="flex items-center justify-center lg:justify-start mb-6">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/90 border border-slate-700/80 shadow-lg text-xs font-semibold backdrop-blur-md">
             <span className="flex h-2 w-2 rounded-full bg-emerald-400 animate-ping" />
@@ -34,10 +33,8 @@ export const HeroSection: React.FC = () => {
           </div>
         </div>
 
-        {/* Hero Grid: Main Pitch & Interactive Live Ranker Card */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
-          
-          {/* Left Column: Heading, Subtitle & CTAs (7 Cols) */}
+
           <div className="lg:col-span-7 text-center lg:text-left">
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black font-display tracking-tight text-white leading-[1.15]">
               Your Preparation <br className="hidden sm:inline" />
@@ -48,7 +45,6 @@ export const HeroSection: React.FC = () => {
               Stop wandering between random videos and unstructured study. Join Jhansi’s most disciplined coaching institute with daily 1-hour speed tests, ex-ranker faculty, and a dedicated 200-seat AC study library.
             </p>
 
-            {/* Core Trust Checkpoints */}
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs text-slate-300 font-medium">
               <div className="flex items-center justify-center lg:justify-start gap-2 bg-slate-900/60 p-2.5 rounded-xl border border-slate-800">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -64,7 +60,6 @@ export const HeroSection: React.FC = () => {
               </div>
             </div>
 
-            {/* High-Converting Action Buttons */}
             <div className="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
               <Link
                 to="/courses"
@@ -83,18 +78,15 @@ export const HeroSection: React.FC = () => {
               </button>
             </div>
 
-            {/* Local Jhansi Location Cue */}
             <div className="mt-6 flex items-center justify-center lg:justify-start gap-2 text-xs text-slate-400">
               <MapPin className="w-4 h-4 text-amber-400 shrink-0" />
               <span>Offline Classrooms at <strong>Elite Chauraha</strong> & <strong>Sadar Bazar</strong>, Jhansi</span>
             </div>
           </div>
 
-          {/* Right Column: Hero Visual Card with Recent AIR Ranker & Quick Live Batch Box (5 Cols) */}
           <div className="lg:col-span-5 relative">
             <div className="bg-gradient-to-b from-slate-900/90 to-slate-950/90 rounded-2xl border border-slate-800 p-5 sm:p-6 shadow-2xl backdrop-blur-xl relative overflow-hidden">
-              
-              {/* Highlight Badge */}
+
               <div className="flex items-center justify-between border-b border-slate-800 pb-4 mb-4">
                 <div className="flex items-center gap-2">
                   <Award className="w-5 h-5 text-amber-400" />
@@ -105,7 +97,6 @@ export const HeroSection: React.FC = () => {
                 </span>
               </div>
 
-              {/* Topper Spotlight */}
               <div className="flex items-center gap-4 bg-slate-900 p-3.5 rounded-xl border border-slate-800 mb-4">
                 <img
                   src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200"
@@ -122,7 +113,6 @@ export const HeroSection: React.FC = () => {
                 </div>
               </div>
 
-              {/* Live Batch Card */}
               <div className="bg-blue-950/40 rounded-xl p-3.5 border border-blue-800/40 mb-4">
                 <div className="flex items-center justify-between text-xs font-bold mb-1.5">
                   <span className="text-amber-300 flex items-center gap-1">
@@ -134,7 +124,6 @@ export const HeroSection: React.FC = () => {
                 <p className="text-[11px] text-slate-300 mt-1">Morning 07:30 AM to 11:30 AM • Elite Campus</p>
               </div>
 
-              {/* Quick Batch CTA */}
               <button
                 onClick={() => openCounsellingModal("SSC CGL 2025 Tier I + II Target Batch")}
                 className="w-full py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-extrabold text-xs shadow-md transition-all flex items-center justify-center gap-2"
@@ -143,7 +132,6 @@ export const HeroSection: React.FC = () => {
                 Reserve Free 2-Day Trial Seat
               </button>
 
-              {/* Student Trust Quote */}
               <div className="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] text-slate-400">
                 <div className="flex items-center gap-1 text-amber-400 font-bold">
                   <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />

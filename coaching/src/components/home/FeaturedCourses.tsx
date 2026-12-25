@@ -17,14 +17,13 @@ export const FeaturedCourses: React.FC = () => {
   return (
     <section className="py-16 sm:py-24 bg-slate-50 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         <SectionHeading
           badge="Target Exam Programs"
           title="Targeted Batches Designed for Single-Attempt Selection"
           subtitle="Rigorous classroom syllabus, bilingual study notes, and daily timed mock drills tailored for Central & State Government examinations."
         />
 
-        {/* Category Filter Pills */}
         <div className="flex items-center justify-center flex-wrap gap-2 mb-10">
           {categories.map((cat) => (
             <button
@@ -41,14 +40,12 @@ export const FeaturedCourses: React.FC = () => {
           ))}
         </div>
 
-        {/* Course Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {filteredCourses.slice(0, 6).map((course) => (
             <CourseCard key={course.id} course={course} />
           ))}
         </div>
 
-        {/* Bottom View All Link */}
         <div className="mt-12 text-center">
           <Link
             to="/courses"

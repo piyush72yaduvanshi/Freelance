@@ -20,7 +20,7 @@ export const PricingCard: React.FC<PricingCardProps> = ({ pkg }) => {
           : 'bg-noir-900/90 border border-noir-800 hover:border-gold-500/40 shadow-xl'
       }`}
     >
-      {/* Badge */}
+
       {pkg.badge && (
         <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-gold-400 to-amber-500 text-noir-950 text-[10px] font-bold uppercase tracking-[0.2em] shadow-lg">
           {pkg.badge}
@@ -28,7 +28,7 @@ export const PricingCard: React.FC<PricingCardProps> = ({ pkg }) => {
       )}
 
       <div>
-        {/* Header */}
+
         <div className="border-b border-noir-800 pb-6 mb-6">
           <span className="text-xs uppercase font-semibold tracking-[0.2em] text-gold-400 block mb-1">
             {pkg.targetAudience}
@@ -53,7 +53,6 @@ export const PricingCard: React.FC<PricingCardProps> = ({ pkg }) => {
           </div>
         </div>
 
-        {/* Feature List */}
         <div className="space-y-3 mb-8">
           <span className="text-[11px] uppercase font-semibold tracking-wider text-ivory-400 block">
             What is Included:
@@ -67,7 +66,6 @@ export const PricingCard: React.FC<PricingCardProps> = ({ pkg }) => {
         </div>
       </div>
 
-      {/* Booking CTA */}
       <div className="pt-4 border-t border-noir-800 space-y-2">
         <Button
           variant={pkg.highlighted ? 'gold' : 'primary'}

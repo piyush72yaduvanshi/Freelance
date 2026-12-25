@@ -17,31 +17,23 @@ export const HomePage: React.FC = () => {
 
   return (
     <div className="relative">
-      {/* 1. Grand Editorial Hero */}
+
       <HeroSection />
 
-      {/* 2. Trust Bar & Product Partners */}
       <TrustBar />
 
-      {/* 3. Featured 8-Category Salon Menu */}
       <FeaturedServices />
 
-      {/* 4. Interactive Transformation Comparison Slider */}
       <BeforeAfterSlider />
 
-      {/* 5. Royal Bundelkhand Bridal Spotlight */}
       <BridalBanner />
 
-      {/* 6. Curated Packages Preview */}
       <PackagesPreview />
 
-      {/* 7. Master Stylists Spotlight */}
       <StylistSpotlight />
 
-      {/* 8. Verified Jhansi Testimonials */}
       <TestimonialsSection />
 
-      {/* 9. Atelier Location, Hours & Map */}
       <LocationHoursSection />
     </div>
   );

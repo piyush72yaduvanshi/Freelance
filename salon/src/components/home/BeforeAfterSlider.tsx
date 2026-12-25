@@ -9,7 +9,7 @@ export const BeforeAfterSlider: React.FC = () => {
   const { openBooking } = useBookingModal();
   const beforeAfterItems = GALLERY_DATA.filter((item) => item.isBeforeAfter);
   const [selectedIdx, setSelectedIdx] = useState(0);
-  const [sliderPosition, setSliderPosition] = useState(50); // percentage
+  const [sliderPosition, setSliderPosition] = useState(50);
 
   const currentItem = beforeAfterItems[selectedIdx] || beforeAfterItems[0];
 
@@ -28,7 +28,7 @@ export const BeforeAfterSlider: React.FC = () => {
 
   return (
     <section className="py-20 lg:py-28 bg-noir-950 relative overflow-hidden">
-      {/* Subtle Glow */}
+
       <div className="absolute top-1/2 left-0 w-80 h-80 bg-gold-500/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -38,7 +38,6 @@ export const BeforeAfterSlider: React.FC = () => {
           subtitle="Slide to inspect the bespoke color corrections, hair reconstructive smoothing, and royal bridal makeovers crafted at our Civil Lines studio."
         />
 
-        {/* Transformation Category Selector */}
         <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 my-10">
           {beforeAfterItems.map((item, idx) => (
             <button
@@ -58,16 +57,15 @@ export const BeforeAfterSlider: React.FC = () => {
           ))}
         </div>
 
-        {/* Main Interactive Comparison Stage */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
-          {/* Slider Container (7 cols) */}
+
           <div className="lg:col-span-8">
             <div
               className="relative w-full h-[380px] sm:h-[480px] rounded-xl overflow-hidden shadow-2xl border border-gold-500/30 cursor-ew-resize select-none touch-none"
               onMouseMove={handleSliderMove}
               onTouchMove={handleSliderMove}
             >
-              {/* After Image (Full Background) */}
+
               <img
                 src={currentItem.afterImage}
                 alt={`After: ${currentItem.title}`}
@@ -77,7 +75,6 @@ export const BeforeAfterSlider: React.FC = () => {
                 After Noiré
               </div>
 
-              {/* Before Image (Clipped Left Side) */}
               <div
                 className="absolute inset-0 overflow-hidden pointer-events-none"
                 style={{ width: `${sliderPosition}%` }}
@@ -93,7 +90,6 @@ export const BeforeAfterSlider: React.FC = () => {
                 </div>
               </div>
 
-              {/* Divider Line & Handle */}
               <div
                 className="absolute top-0 bottom-0 z-30 w-1 bg-gold-300 shadow-[0_0_15px_rgba(215,180,76,0.8)] pointer-events-none"
                 style={{ left: `${sliderPosition}%` }}
@@ -103,14 +99,12 @@ export const BeforeAfterSlider: React.FC = () => {
                 </div>
               </div>
 
-              {/* Interactive Hint */}
               <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 px-4 py-1.5 rounded-full bg-noir-950/80 backdrop-blur-md border border-noir-750 text-[10px] sm:text-xs text-ivory-300 tracking-wider">
                 Drag or hover to compare results
               </div>
             </div>
           </div>
 
-          {/* Details & Action Panel (4 cols) */}
           <div className="lg:col-span-4 space-y-6 bg-noir-900 border border-gold-500/20 p-6 sm:p-8 rounded-xl shadow-xl">
             <div>
               <span className="text-[10px] uppercase font-semibold tracking-[0.2em] text-gold-400 block mb-1">

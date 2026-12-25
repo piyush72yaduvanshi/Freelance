@@ -42,7 +42,7 @@ export const BookingModal: React.FC = () => {
 
   useEffect(() => {
     if (isOpen) {
-      // Get today's date in YYYY-MM-DD
+
       const today = new Date().toISOString().split('T')[0];
       setFormData({
         name: '',
@@ -91,7 +91,6 @@ export const BookingModal: React.FC = () => {
 
     setIsSubmitting(true);
 
-    // Simulate luxury appointment confirmation
     setTimeout(() => {
       const generatedId = `NOIRE-JH-${Math.floor(1000 + Math.random() * 9000)}`;
       setBookingId(generatedId);
@@ -109,11 +108,11 @@ export const BookingModal: React.FC = () => {
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 overflow-y-auto bg-noir-950/80 backdrop-blur-md transition-opacity duration-300">
-      <div 
+      <div
         className="relative w-full max-w-2xl bg-noir-900 border border-gold-500/30 rounded-lg shadow-2xl overflow-hidden my-8"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Modal Header */}
+
         <div className="relative px-6 py-5 bg-gradient-to-r from-noir-900 via-noir-850 to-noir-900 border-b border-gold-500/20 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-9 h-9 rounded-full bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400">
@@ -138,7 +137,6 @@ export const BookingModal: React.FC = () => {
           </button>
         </div>
 
-        {/* Modal Body */}
         <div className="p-6 sm:p-8 max-h-[80vh] overflow-y-auto">
           {isSuccess ? (
             <div className="text-center py-6">
@@ -203,7 +201,7 @@ export const BookingModal: React.FC = () => {
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-5">
-              {/* Service Selection */}
+
               <div>
                 <label className="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-2">
                   1. Select Experience / Service *
@@ -234,7 +232,6 @@ export const BookingModal: React.FC = () => {
                 {errors.service && <p className="text-red-400 text-xs mt-1">{errors.service}</p>}
               </div>
 
-              {/* Guest & Stylist Row */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-semibold uppercase tracking-wider text-ivory-300 mb-2">
@@ -273,7 +270,6 @@ export const BookingModal: React.FC = () => {
                 </div>
               </div>
 
-              {/* Date & Time Row */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-2">
@@ -316,7 +312,6 @@ export const BookingModal: React.FC = () => {
                 </div>
               </div>
 
-              {/* Name & Phone Row */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-2">
@@ -355,7 +350,6 @@ export const BookingModal: React.FC = () => {
                 </div>
               </div>
 
-              {/* Special Notes */}
               <div>
                 <label className="block text-xs font-semibold uppercase tracking-wider text-ivory-300 mb-2">
                   Special Notes or Bridal Requirements (Optional)
@@ -370,13 +364,11 @@ export const BookingModal: React.FC = () => {
                 />
               </div>
 
-              {/* Security & Cleanliness Guarantee */}
               <div className="flex items-center gap-2 text-xs text-ivory-400 bg-noir-850/60 p-3 rounded border border-noir-750">
                 <ShieldCheck className="w-4 h-4 text-gold-400 flex-shrink-0" />
                 <span>100% Autoclave Sterilized • 0-Cancellation Penalty • Free Valet Parking</span>
               </div>
 
-              {/* Submit CTA */}
               <div className="pt-2">
                 <Button
                   type="submit"

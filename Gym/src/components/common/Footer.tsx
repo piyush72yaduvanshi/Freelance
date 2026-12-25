@@ -11,13 +11,13 @@ interface FooterProps {
 export const Footer: React.FC<FooterProps> = ({ onOpenTrialModal }) => {
   return (
     <footer className="bg-iron-950 border-t border-iron-800/80 pt-16 pb-24 lg:pb-12 text-slate-400 relative overflow-hidden">
-      {/* Subtle Glow effects */}
+
       <div className="absolute top-0 left-1/4 w-96 h-96 bg-gold-500/5 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-crimson-600/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 pb-12 border-b border-iron-850">
-          {/* Col 1: Brand & Bio */}
+
           <div className="space-y-4">
             <Link to="/" className="flex items-center gap-3 group">
               <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-iron-800 to-iron-900 border border-gold-500/50 flex items-center justify-center shadow-lg">
@@ -48,7 +48,6 @@ export const Footer: React.FC<FooterProps> = ({ onOpenTrialModal }) => {
             </div>
           </div>
 
-          {/* Col 2: Quick Links */}
           <div className="space-y-4">
             <h3 className="font-display text-base font-bold text-white uppercase tracking-wider flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-gold-400" />
@@ -88,7 +87,6 @@ export const Footer: React.FC<FooterProps> = ({ onOpenTrialModal }) => {
             </ul>
           </div>
 
-          {/* Col 3: Operating Hours */}
           <div className="space-y-4">
             <h3 className="font-display text-base font-bold text-white uppercase tracking-wider flex items-center gap-2">
               <Clock className="w-4 h-4 text-gold-400" />
@@ -121,13 +119,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenTrialModal }) => {
             </div>
           </div>
 
-          {/* Col 4: Location & Direct Contact */}
           <div className="space-y-4">
             <h3 className="font-display text-base font-bold text-white uppercase tracking-wider flex items-center gap-2">
               <MapPin className="w-4 h-4 text-crimson-500" />
               Jhansi Facility
             </h3>
-            
+
             <div className="text-sm space-y-2">
               <p className="text-slate-300">
                 {BUSINESS_CONFIG.address.street}
@@ -175,7 +172,6 @@ export const Footer: React.FC<FooterProps> = ({ onOpenTrialModal }) => {
           </div>
         </div>
 
-        {/* Bottom Bar with Demo Disclosure */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div className="flex items-center gap-2 text-center md:text-left">
             <ShieldCheck className="w-4 h-4 text-gold-400 shrink-0" />

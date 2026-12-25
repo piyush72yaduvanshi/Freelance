@@ -31,7 +31,7 @@ export const CounsellingModal: React.FC = () => {
 
   useEffect(() => {
     if (!isCounsellingOpen) {
-      // Reset state after close
+
       setTimeout(() => {
         setIsSubmitted(false);
         setErrors({});
@@ -59,7 +59,6 @@ export const CounsellingModal: React.FC = () => {
     setErrors({});
     setIsSubmitting(true);
 
-    // Simulate fast processing
     setTimeout(() => {
       setIsSubmitting(false);
       setIsSubmitted(true);
@@ -79,11 +78,11 @@ export const CounsellingModal: React.FC = () => {
 
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6 animate-fadeIn">
-      <div 
+      <div
         className="bg-white rounded-2xl shadow-2xl max-w-lg w-full overflow-hidden border border-slate-100 relative"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Modal Top Header */}
+
         <div className="bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white p-5 sm:p-6 relative">
           <button
             onClick={closeCounsellingModal}
@@ -92,7 +91,7 @@ export const CounsellingModal: React.FC = () => {
           >
             <X className="w-5 h-5" />
           </button>
-          
+
           <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-400/20 text-amber-300 border border-amber-400/30 uppercase tracking-wider mb-2">
             <Sparkles className="w-3 h-3 text-amber-300" /> Free 2-Day Demo Class & Counselling
           </div>
@@ -104,7 +103,6 @@ export const CounsellingModal: React.FC = () => {
           </p>
         </div>
 
-        {/* Modal Body */}
         <div className="p-5 sm:p-6">
           {isSubmitted ? (
             <div className="text-center py-6">
@@ -152,7 +150,7 @@ export const CounsellingModal: React.FC = () => {
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-4">
-              {/* Full Name */}
+
               <div>
                 <label className="block text-xs font-bold text-slate-700 mb-1">
                   Full Name <span className="text-red-500">*</span>
@@ -169,7 +167,6 @@ export const CounsellingModal: React.FC = () => {
                 {errors.name && <p className="text-red-500 text-xs mt-1 font-medium">{errors.name}</p>}
               </div>
 
-              {/* Mobile Phone */}
               <div>
                 <label className="block text-xs font-bold text-slate-700 mb-1">
                   WhatsApp / Mobile Number <span className="text-red-500">*</span>
@@ -190,7 +187,6 @@ export const CounsellingModal: React.FC = () => {
                 {errors.phone && <p className="text-red-500 text-xs mt-1 font-medium">{errors.phone}</p>}
               </div>
 
-              {/* Target Course */}
               <div>
                 <label className="block text-xs font-bold text-slate-700 mb-1">
                   Target Exam / Course <span className="text-red-500">*</span>
@@ -212,7 +208,6 @@ export const CounsellingModal: React.FC = () => {
                 {errors.course && <p className="text-red-500 text-xs mt-1 font-medium">{errors.course}</p>}
               </div>
 
-              {/* Batch Timing Preference */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <label className="block text-xs font-bold text-slate-700 mb-1">
@@ -244,7 +239,6 @@ export const CounsellingModal: React.FC = () => {
                 </div>
               </div>
 
-              {/* Optional Query / Message */}
               <div>
                 <label className="block text-xs font-bold text-slate-700 mb-1">
                   Any specific question or weak subject? (Optional)
@@ -258,7 +252,6 @@ export const CounsellingModal: React.FC = () => {
                 />
               </div>
 
-              {/* Submit CTA */}
               <button
                 type="submit"
                 disabled={isSubmitting}

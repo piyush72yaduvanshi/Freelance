@@ -65,7 +65,7 @@ export const AboutPage: React.FC = () => {
 
   return (
     <div className="space-y-20 sm:space-y-28 pb-16">
-      {/* Page Hero */}
+
       <section className="bg-gradient-to-br from-brand-50 via-white to-sky-50 pt-10 sm:pt-16 pb-12 sm:pb-16 border-b border-slate-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-50 border border-brand-200 text-brand-800">
@@ -81,7 +81,6 @@ export const AboutPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Mission & Story */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
@@ -112,7 +111,7 @@ export const AboutPage: React.FC = () => {
                 loading="lazy"
               />
             </div>
-            {/* Overlay Badge */}
+
             <div className="absolute -bottom-5 left-6 bg-white px-5 py-3 rounded-2xl shadow-card border border-slate-100 flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center">
                 <Award className="w-5 h-5" />
@@ -126,7 +125,6 @@ export const AboutPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Core Values */}
       <section className="bg-slate-50/80 py-16 sm:py-20 border-y border-slate-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
@@ -155,7 +153,6 @@ export const AboutPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Timeline / Milestones */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           badge="Our Journey"
@@ -164,7 +161,7 @@ export const AboutPage: React.FC = () => {
         />
 
         <div className="relative">
-          {/* Vertical line */}
+
           <div className="absolute left-6 sm:left-1/2 top-0 bottom-0 w-0.5 bg-brand-200 hidden sm:block" />
 
           <div className="space-y-8">
@@ -175,7 +172,7 @@ export const AboutPage: React.FC = () => {
                   idx % 2 === 0 ? 'sm:flex-row' : 'sm:flex-row-reverse'
                 }`}
               >
-                {/* Content */}
+
                 <div className={`sm:w-1/2 ${idx % 2 === 0 ? 'sm:pr-12' : 'sm:pl-12'}`}>
                   <div className="bg-white border border-slate-200/80 rounded-2xl p-5 shadow-soft space-y-2">
                     <span className="text-brand-700 text-lg font-extrabold font-display">{ms.year}</span>
@@ -183,7 +180,6 @@ export const AboutPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Dot */}
                 <div className="absolute left-6 sm:left-1/2 transform sm:-translate-x-1/2 hidden sm:block">
                   <div className="w-4 h-4 bg-brand-600 rounded-full border-4 border-white shadow-md" />
                 </div>
@@ -193,7 +189,6 @@ export const AboutPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Clinic Facilities List */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           badge="Infrastructure"
@@ -212,7 +207,6 @@ export const AboutPage: React.FC = () => {
         </div>
       </section>
 
-      {/* CTA */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 pb-8">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
           Experience the Careline Difference

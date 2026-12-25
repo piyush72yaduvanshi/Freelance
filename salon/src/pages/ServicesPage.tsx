@@ -20,16 +20,14 @@ export const ServicesPage: React.FC = () => {
 
   const filteredServices = useMemo(() => {
     return SERVICES_DATA.filter((srv: ServiceItem) => {
-      // Category match
+
       const matchesCategory = selectedCategory === 'all' || srv.category === selectedCategory;
 
-      // Gender match
       const matchesGender =
         genderFilter === 'all' ||
         srv.gender === genderFilter ||
         srv.gender === 'unisex';
 
-      // Search match
       const matchesSearch =
         srv.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
         srv.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -43,7 +41,7 @@ export const ServicesPage: React.FC = () => {
   return (
     <div className="py-12 sm:py-16 lg:py-24 bg-noir-950 min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Editorial Page Header */}
+
         <div className="text-center max-w-3xl mx-auto mb-14">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-[0.2em] mb-4">
             <Sparkles className="w-3.5 h-3.5 text-gold-400" />
@@ -60,11 +58,10 @@ export const ServicesPage: React.FC = () => {
           </p>
         </div>
 
-        {/* Filters & Search Toolbar */}
         <div className="bg-noir-900 border border-noir-800 rounded-2xl p-6 shadow-xl mb-12 space-y-6">
-          {/* Top Row: Search & Gender Switcher */}
+
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-            {/* Search Input */}
+
             <div className="relative w-full sm:max-w-md">
               <Search className="w-4 h-4 text-gold-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
               <input
@@ -76,7 +73,6 @@ export const ServicesPage: React.FC = () => {
               />
             </div>
 
-            {/* Gender Filter Tabs */}
             <div className="flex items-center gap-1.5 bg-noir-850 p-1 rounded-sm border border-noir-750 w-full sm:w-auto justify-center">
               {[
                 { id: 'all', label: 'All Services' },
@@ -99,7 +95,6 @@ export const ServicesPage: React.FC = () => {
             </div>
           </div>
 
-          {/* Bottom Row: Category Pills */}
           <div className="pt-4 border-t border-noir-800 flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
             <span className="text-xs font-semibold uppercase tracking-wider text-gold-400 flex items-center gap-1 flex-shrink-0 mr-2">
               <Filter className="w-3.5 h-3.5" />
@@ -122,7 +117,6 @@ export const ServicesPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Services List Count Indicator */}
         <div className="flex items-center justify-between mb-8 text-xs text-ivory-400">
           <span>
             Showing <strong>{filteredServices.length}</strong> available salon rituals
@@ -133,7 +127,6 @@ export const ServicesPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Service Cards Grid */}
         {filteredServices.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredServices.map((service: ServiceItem) => (
@@ -159,7 +152,6 @@ export const ServicesPage: React.FC = () => {
           </div>
         )}
 
-        {/* Custom Consultation Callout Banner */}
         <div className="mt-20 bg-gradient-to-r from-noir-900 via-noir-850 to-noir-900 border border-gold-500/30 rounded-2xl p-8 sm:p-10 flex flex-col lg:flex-row items-center justify-between gap-8 shadow-2xl">
           <div className="space-y-2 text-center lg:text-left">
             <div className="flex items-center justify-center lg:justify-start gap-2">

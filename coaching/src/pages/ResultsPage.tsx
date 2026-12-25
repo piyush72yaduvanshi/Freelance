@@ -32,8 +32,7 @@ export const ResultsPage: React.FC = () => {
   return (
     <div className="py-10 sm:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Page Title */}
+
         <div className="text-center max-w-3xl mx-auto mb-12">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-900 border border-amber-300 uppercase tracking-wider mb-3">
             <Trophy className="w-3.5 h-3.5 text-amber-600" />
@@ -47,7 +46,6 @@ export const ResultsPage: React.FC = () => {
           </p>
         </div>
 
-        {/* Top Annual Performance Dashboard Metrics */}
         <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white rounded-2xl p-6 sm:p-8 mb-12 border border-slate-800 shadow-2xl">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-8">
             <div className="text-center lg:text-left">
@@ -58,7 +56,6 @@ export const ResultsPage: React.FC = () => {
               </p>
             </div>
 
-            {/* Year Wise Breakdown Mini-Grid */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 w-full lg:w-auto">
               {RESULT_YEAR_STATS.map((stat) => (
                 <div key={stat.year} className="bg-slate-800/80 p-3.5 rounded-xl border border-slate-700 text-center">
@@ -71,11 +68,9 @@ export const ResultsPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Filter and Search Dashboard */}
         <div className="bg-white p-5 sm:p-6 rounded-2xl border border-slate-200 shadow-sm mb-10">
           <div className="flex flex-col md:flex-row gap-4 items-center justify-between">
-            
-            {/* Search Input */}
+
             <div className="relative w-full md:w-80">
               <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
               <input
@@ -87,7 +82,6 @@ export const ResultsPage: React.FC = () => {
               />
             </div>
 
-            {/* Exam & Year Filters */}
             <div className="flex flex-wrap items-center gap-2 w-full md:w-auto justify-end">
               <div className="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0">
                 {examOptions.map((exam) => (
@@ -125,7 +119,6 @@ export const ResultsPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Results Grid */}
         {filteredToppers.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {filteredToppers.map((topper) => (
@@ -149,7 +142,6 @@ export const ResultsPage: React.FC = () => {
           </div>
         )}
 
-        {/* Conversion Prompt */}
         <div className="mt-16 text-center bg-slate-100 rounded-2xl p-8 border border-slate-200 max-w-3xl mx-auto">
           <h3 className="text-xl font-extrabold font-display text-slate-900">
             Want Your Name & Photo on This Board in the Next Exam?

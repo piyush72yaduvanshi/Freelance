@@ -1,11 +1,11 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  GraduationCap, 
-  MapPin, 
-  Clock, 
-  ShieldCheck, 
-  ArrowRight, 
+import {
+  GraduationCap,
+  MapPin,
+  Clock,
+  ShieldCheck,
+  ArrowRight,
   MessageCircle,
   Award
 } from 'lucide-react';
@@ -18,8 +18,7 @@ export const Footer: React.FC = () => {
   return (
     <footer className="bg-slate-950 text-slate-300 pt-16 pb-12 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Top CTA Banner inside Footer */}
+
         <div className="bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 border border-blue-800/50 rounded-2xl p-6 sm:p-10 mb-14 shadow-2xl relative overflow-hidden">
           <div className="absolute -right-10 -bottom-10 w-64 h-64 bg-brand-primary/20 rounded-full blur-3xl pointer-events-none" />
           <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-6 text-center lg:text-left">
@@ -54,10 +53,8 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* 4 Column Footer Content */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 mb-14">
-          
-          {/* Col 1: Brand Info */}
+
           <div>
             <div className="flex items-center gap-2.5 mb-4">
               <div className="w-10 h-10 rounded-xl bg-brand-primary flex items-center justify-center text-white shadow-md">
@@ -76,7 +73,6 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          {/* Col 2: Quick Links */}
           <div>
             <h4 className="text-sm font-bold uppercase tracking-wider text-white mb-4 border-l-2 border-brand-primary pl-2.5">
               Quick Navigation
@@ -121,7 +117,6 @@ export const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Col 3: Popular Courses */}
           <div>
             <h4 className="text-sm font-bold uppercase tracking-wider text-white mb-4 border-l-2 border-amber-500 pl-2.5">
               Target Exam Batches
@@ -160,7 +155,6 @@ export const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Col 4: Campus Locations in Jhansi */}
           <div>
             <h4 className="text-sm font-bold uppercase tracking-wider text-white mb-4 border-l-2 border-emerald-500 pl-2.5">
               Jhansi Campuses
@@ -191,7 +185,6 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* Bottom Bar & Disclaimer */}
         <div className="pt-8 border-t border-slate-800 text-xs text-slate-500 flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-slate-400" />

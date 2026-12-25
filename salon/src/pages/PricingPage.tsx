@@ -18,7 +18,7 @@ export const PricingPage: React.FC = () => {
   return (
     <div className="py-12 sm:py-16 lg:py-24 bg-noir-950 min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
+
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-[0.2em] mb-4">
             <Sparkles className="w-3.5 h-3.5 text-gold-400" />
@@ -35,14 +35,12 @@ export const PricingPage: React.FC = () => {
           </p>
         </div>
 
-        {/* 4 Packages Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 mb-20">
           {PRICING_PACKAGES.map((pkg: PricingPackage) => (
             <PricingCard key={pkg.id} pkg={pkg} />
           ))}
         </div>
 
-        {/* Membership Privé Section */}
         <div className="bg-gradient-to-b from-noir-900 via-noir-850 to-noir-900 border border-gold-500/30 rounded-3xl p-8 sm:p-12 mb-20 shadow-2xl relative overflow-hidden">
           <div className="absolute -top-32 -right-32 w-80 h-80 bg-gold-500/10 rounded-full blur-3xl pointer-events-none" />
 
@@ -110,7 +108,6 @@ export const PricingPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Pricing FAQs */}
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-10">
             <div className="inline-flex items-center gap-2 text-gold-400 text-xs font-semibold uppercase tracking-wider mb-2">

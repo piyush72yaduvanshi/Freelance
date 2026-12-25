@@ -8,12 +8,12 @@ import { ArrowRight, Trophy } from 'lucide-react';
 export const ToppersHall: React.FC = () => {
   return (
     <section className="py-16 sm:py-24 bg-slate-900 text-white relative overflow-hidden">
-      {/* Background decorations */}
+
       <div className="absolute inset-0 mesh-gradient opacity-60 pointer-events-none" />
       <div className="absolute top-1/2 left-0 w-96 h-96 bg-brand-primary/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         <SectionHeading
           badge="Hall of Fame & Top Ranks"
           title="Real Students. Real Selections. Right from Jhansi."
@@ -21,14 +21,12 @@ export const ToppersHall: React.FC = () => {
           dark={true}
         />
 
-        {/* Top 3 Featured Toppers Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {TOPPERS_DATA.slice(0, 6).map((topper) => (
             <ResultCard key={topper.id} topper={topper} />
           ))}
         </div>
 
-        {/* Action Bar linking to full Results page */}
         <div className="mt-12 text-center">
           <Link
             to="/results"

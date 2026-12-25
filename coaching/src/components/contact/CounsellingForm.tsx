@@ -108,7 +108,7 @@ export const CounsellingForm: React.FC = () => {
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-4">
-        {/* Name */}
+
         <div>
           <label className="block text-xs font-bold text-slate-700 mb-1">
             Full Name <span className="text-red-500">*</span>
@@ -125,7 +125,6 @@ export const CounsellingForm: React.FC = () => {
           {errors.name && <p className="text-red-500 text-xs mt-1 font-medium">{errors.name}</p>}
         </div>
 
-        {/* Mobile Phone */}
         <div>
           <label className="block text-xs font-bold text-slate-700 mb-1">
             WhatsApp / Mobile Number <span className="text-red-500">*</span>
@@ -146,7 +145,6 @@ export const CounsellingForm: React.FC = () => {
           {errors.phone && <p className="text-red-500 text-xs mt-1 font-medium">{errors.phone}</p>}
         </div>
 
-        {/* Course */}
         <div>
           <label className="block text-xs font-bold text-slate-700 mb-1">
             Target Exam / Course <span className="text-red-500">*</span>
@@ -167,7 +165,6 @@ export const CounsellingForm: React.FC = () => {
           {errors.course && <p className="text-red-500 text-xs mt-1 font-medium">{errors.course}</p>}
         </div>
 
-        {/* Batch Timing */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div>
             <label className="block text-xs font-bold text-slate-700 mb-1">
@@ -199,7 +196,6 @@ export const CounsellingForm: React.FC = () => {
           </div>
         </div>
 
-        {/* Message */}
         <div>
           <label className="block text-xs font-bold text-slate-700 mb-1">
             Questions / Weak Subject Areas (Optional)
@@ -213,7 +209,6 @@ export const CounsellingForm: React.FC = () => {
           />
         </div>
 
-        {/* Submit button */}
         <button
           type="submit"
           disabled={isSubmitting}

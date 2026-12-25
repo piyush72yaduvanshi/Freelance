@@ -92,13 +92,12 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#FAF7F2] text-[#231F1D] overflow-x-hidden">
-      {/* Top Demo Banner */}
+
       <div className="bg-[#231F1D] text-[#EFE9DF] text-[11px] tracking-wide py-2 px-4 text-center flex items-center justify-center gap-2">
         <Sparkles className="w-3.5 h-3.5 text-[#D2A36C]" />
         <span>DEMO SHOWCASE: Virasat Home Studio — Handcrafted Furniture Concept | Complimentary Delivery in Jhansi</span>
       </div>
 
-      {/* Navbar */}
       <header className="sticky top-0 z-40 bg-[#FAF7F2]/95 backdrop-blur-md border-b border-[#E7DFD3]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
           <a href="#top" className="flex items-center gap-2.5 shrink-0">
@@ -155,7 +154,6 @@ export default function App() {
         )}
       </header>
 
-      {/* Hero Section */}
       <section id="top" className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 lg:pt-16 lg:pb-24">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-6 space-y-7">
@@ -206,7 +204,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Trust Bar */}
       <section className="border-y border-[#E7DFD3] bg-[#F4EFE7]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7 grid grid-cols-2 lg:grid-cols-4 gap-6 text-sm">
           {[
@@ -228,7 +225,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Categories */}
       <section id="categories" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div>
@@ -260,7 +256,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Shop / Product Catalogue */}
       <section id="shop" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
           <div>
@@ -295,7 +290,6 @@ export default function App() {
           </div>
         </div>
 
-        {/* Category Filter Pills */}
         <div className="flex gap-2 overflow-x-auto no-scrollbar pb-3 mb-8">
           {(['All', ...CATEGORIES.map((c) => c.name)] as const).map((cat) => (
             <button
@@ -371,7 +365,6 @@ export default function App() {
         )}
       </section>
 
-      {/* About Brand */}
       <section id="about" className="bg-[#231F1D] text-[#FAF7F2] py-20 lg:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 grid grid-cols-2 gap-4">
@@ -396,7 +389,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Gallery */}
       <section id="gallery" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <p className="text-xs uppercase tracking-[0.2em] text-[#B46A3C] font-bold mb-2">Lookbook</p>
@@ -416,7 +408,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Reviews */}
       <section id="reviews" className="bg-[#F4EFE7] py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-xl mx-auto mb-12">
@@ -440,7 +431,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Contact / Showroom */}
       <section id="contact" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="grid lg:grid-cols-12 gap-10 bg-white rounded-[2rem] border border-[#E7DFD3] overflow-hidden shadow-lg shadow-[#231F1D]/5">
           <div className="lg:col-span-5 bg-[#231F1D] text-[#FAF7F2] p-8 sm:p-10 space-y-7">
@@ -496,7 +486,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Footer */}
       <footer className="bg-[#1B1816] text-[#BFB5A8] py-12 border-t border-[#2E2925]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <div className="flex items-center gap-2.5 text-white">
@@ -508,7 +497,6 @@ export default function App() {
         </div>
       </footer>
 
-      {/* Product Details Modal */}
       {activeProduct && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4" onClick={() => setActiveProduct(null)}>
           <div className="bg-[#FAF7F2] rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto grid md:grid-cols-2 shadow-2xl" onClick={(e) => e.stopPropagation()}>
@@ -559,7 +547,6 @@ export default function App() {
         </div>
       )}
 
-      {/* Cart Drawer */}
       {cartOpen && (
         <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex justify-end" onClick={() => setCartOpen(false)}>
           <div className="bg-[#FAF7F2] w-full max-w-md h-full flex flex-col shadow-2xl" onClick={(e) => e.stopPropagation()}>
@@ -614,7 +601,6 @@ export default function App() {
         </div>
       )}
 
-      {/* Wishlist Drawer */}
       {wishlistOpen && (
         <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex justify-end" onClick={() => setWishlistOpen(false)}>
           <div className="bg-[#FAF7F2] w-full max-w-md h-full flex flex-col shadow-2xl" onClick={(e) => e.stopPropagation()}>
@@ -643,7 +629,6 @@ export default function App() {
         </div>
       )}
 
-      {/* Toast Notification */}
       {toast && (
         <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] bg-[#231F1D] text-white px-5 py-3 rounded-full text-xs font-semibold shadow-2xl flex items-center gap-2">
           <CheckCircle2 className="w-4 h-4 text-[#D2A36C]" />

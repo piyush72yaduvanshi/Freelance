@@ -3,7 +3,7 @@ export interface ValidationErrors {
 }
 
 export const validateIndianPhone = (phone: string): boolean => {
-  // Accepts 10-digit mobile number, with optional +91 or 0 prefix
+
   const cleaned = phone.replace(/[\s-]/g, '');
   const indianPhoneRegex = /^(?:\+91|91|0)?[6-9]\d{9}$/;
   return indianPhoneRegex.test(cleaned);

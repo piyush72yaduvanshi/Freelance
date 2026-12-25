@@ -9,7 +9,7 @@ export const FloatingCTAs: React.FC = () => {
 
   return (
     <>
-      {/* Mobile Sticky Bottom Floating Action Bar */}
+
       <div className="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-lg border-t border-slate-200 shadow-2xl p-2 sm:hidden flex items-center gap-2">
         <a
           href={`tel:${ACADEMY_CONFIG.contact.phoneCall}`}
@@ -40,7 +40,6 @@ export const FloatingCTAs: React.FC = () => {
         </button>
       </div>
 
-      {/* Desktop Floating WhatsApp Pill Button */}
       <div className="hidden sm:block fixed bottom-6 right-6 z-40">
         <a
           href={getWhatsAppLink()}

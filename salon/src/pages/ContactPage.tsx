@@ -69,7 +69,7 @@ export const ContactPage: React.FC = () => {
   return (
     <div className="py-12 sm:py-16 lg:py-24 bg-noir-950 min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
+
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-[0.2em] mb-4">
             <MapPin className="w-4 h-4 text-gold-400" />
@@ -86,16 +86,14 @@ export const ContactPage: React.FC = () => {
           </p>
         </div>
 
-        {/* 2 Column Layout: Details + Interactive Form */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-20">
-          {/* Contact Details & Hours (5 cols) */}
+
           <div className="lg:col-span-5 space-y-6">
             <div className="bg-noir-900 border border-gold-500/30 rounded-2xl p-6 sm:p-8 space-y-6 shadow-2xl">
               <h3 className="font-serif text-2xl text-ivory-50">
                 Salon Information
               </h3>
 
-              {/* Address */}
               <div className="flex items-start gap-3.5">
                 <div className="w-10 h-10 rounded-full bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 flex-shrink-0 mt-0.5">
                   <MapPin className="w-5 h-5" />
@@ -119,7 +117,6 @@ export const ContactPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Phone & WhatsApp */}
               <div className="flex items-start gap-3.5 pt-4 border-t border-noir-800">
                 <div className="w-10 h-10 rounded-full bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 flex-shrink-0 mt-0.5">
                   <Phone className="w-5 h-5" />
@@ -146,7 +143,6 @@ export const ContactPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Email */}
               <div className="flex items-start gap-3.5 pt-4 border-t border-noir-800">
                 <div className="w-10 h-10 rounded-full bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 flex-shrink-0 mt-0.5">
                   <Mail className="w-5 h-5" />
@@ -164,7 +160,6 @@ export const ContactPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Opening Hours */}
               <div className="flex items-start gap-3.5 pt-4 border-t border-noir-800">
                 <div className="w-10 h-10 rounded-full bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 flex-shrink-0 mt-0.5">
                   <Clock className="w-5 h-5" />
@@ -189,7 +184,6 @@ export const ContactPage: React.FC = () => {
               </div>
             </div>
 
-            {/* Parking & Directions Tip */}
             <div className="bg-noir-900 border border-noir-800 rounded-xl p-5 flex items-start gap-3 text-xs text-ivory-300">
               <Car className="w-5 h-5 text-gold-400 flex-shrink-0 mt-0.5" />
               <div>
@@ -199,7 +193,6 @@ export const ContactPage: React.FC = () => {
             </div>
           </div>
 
-          {/* Form Col (7 cols) */}
           <div className="lg:col-span-7">
             <div className="bg-noir-900 border border-gold-500/30 rounded-2xl p-6 sm:p-10 shadow-2xl">
               <div className="mb-6">
@@ -343,7 +336,6 @@ export const ContactPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Full-width Map Section */}
         <div className="rounded-3xl overflow-hidden border border-gold-500/30 shadow-2xl h-[420px] bg-noir-900 relative">
           <iframe
             src={BUSINESS_CONFIG.address.embedMapUrl}

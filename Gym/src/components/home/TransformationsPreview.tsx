@@ -28,14 +28,13 @@ export const TransformationsPreview: React.FC = () => {
           </Link>
         </div>
 
-        {/* 2 Featured Transformation Cards */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {previewList.map((item) => (
             <div
               key={item.id}
               className="glass-card rounded-2xl overflow-hidden border border-iron-750 p-6 sm:p-8 space-y-6 flex flex-col justify-between shadow-2xl"
             >
-              {/* Top Header */}
+
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <div className="flex items-center gap-2">
@@ -53,7 +52,6 @@ export const TransformationsPreview: React.FC = () => {
                 </div>
               </div>
 
-              {/* Stat Highlights Bar */}
               <div className="grid grid-cols-3 gap-2 bg-iron-950/80 p-3.5 rounded-xl border border-iron-800 text-center">
                 <div>
                   <span className="text-[10px] uppercase font-bold text-slate-500 block">Body Fat</span>
@@ -69,7 +67,6 @@ export const TransformationsPreview: React.FC = () => {
                 </div>
               </div>
 
-              {/* Quote */}
               <div className="relative bg-iron-950/40 p-4 rounded-xl border-l-4 border-gold-500">
                 <Quote className="w-5 h-5 text-gold-500/40 absolute top-2 right-2" />
                 <p className="text-xs sm:text-sm text-slate-300 italic">
@@ -77,7 +74,6 @@ export const TransformationsPreview: React.FC = () => {
                 </p>
               </div>
 
-              {/* Footer details */}
               <div className="pt-2 border-t border-iron-850 flex items-center justify-between text-xs text-slate-400">
                 <span>Program: <strong className="text-white font-medium">{item.programTaken}</strong></span>
                 <span>Coach: <strong className="text-gold-400 font-medium">{item.trainerName}</strong></span>

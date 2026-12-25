@@ -16,7 +16,6 @@ export const PackagesPreview: React.FC = () => {
           subtitle="Transparent, all-inclusive luxury rituals crafted for routine maintenance, party transformations, and royal bridal journeys."
         />
 
-        {/* 3 Main Packages in Home Preview */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 my-12">
           {PRICING_PACKAGES.slice(0, 3).map((pkg) => (
             <PricingCard key={pkg.id} pkg={pkg} />
