@@ -49,7 +49,7 @@ export const DOCTORS: Doctor[] = [
       "Tooth-Colored Cosmetic Restorations"
     ],
     bio: "Dr. Ritu Verma specializes in saving diseased teeth with painless, microscopic root canal treatments and modern cosmetic restorations. Her gentle, reassuring chairside manner makes even the most dental-anxious patients feel relaxed and comfortable.",
-    image: "https://images.unsplash.com/photo-1594824813588-4f8be434f0d7?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80",
     regNumber: "UP-DC/2015/12094",
     education: [
       "BDS - Subharti Dental College, Meerut (2010-2015)",
