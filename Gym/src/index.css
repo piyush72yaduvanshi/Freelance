@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  * {
+    border-color: #161A24;
+  }
+  
+  body {
+    background-color: #07080A;
+    color: #F1F5F9;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-image: 
+      radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.07) 0%, transparent 40%),
+      radial-gradient(circle at 100% 50%, rgba(239, 68, 68, 0.04) 0%, transparent 40%),
+      radial-gradient(circle at 0% 80%, rgba(132, 204, 22, 0.03) 0%, transparent 40%);
+    background-attachment: fixed;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0C0E12;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #262D3E;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #F59E0B;
+  }
+}
+
+.text-glow-gold {
+  text-shadow: 0 0 20px rgba(245, 158, 11, 0.4);
+}
+.text-glow-crimson {
+  text-shadow: 0 0 20px rgba(239, 68, 68, 0.4);
+}
+.border-glow-gold {
+  box-shadow: 0 0 25px -5px rgba(245, 158, 11, 0.25);
+}
+.glass-card {
+  background: rgba(18, 20, 27, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.glass-card-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-card-hover:hover {
+  background: rgba(24, 27, 36, 0.85);
+  border-color: rgba(245, 158, 11, 0.3);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.7), 0 0 20px -5px rgba(245, 158, 11, 0.15);
+}
+.clip-slant {
+  clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%);
+}

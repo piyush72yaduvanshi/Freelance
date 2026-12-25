@@ -1,0 +1,72 @@
+import type { Transformation } from '../types';
+
+export const TRANSFORMATIONS_DATA: Transformation[] = [
+  {
+    id: 'tr-1',
+    name: 'Sameer Dwivedi',
+    age: 29,
+    occupation: 'Software Engineer (Remote, Jhansi)',
+    duration: '24 Weeks (6 Months)',
+    startWeight: '94.5 kg',
+    endWeight: '76.2 kg',
+    bodyFatLost: '-16.8% Body Fat',
+    muscleGained: '+3.4 kg Lean Muscle',
+    story: 'Sitting 10+ hours a day coding had left me with chronic lower back stiffness, 32% body fat, and zero energy. Coach Vikram restructured my weekly workouts around evening strength sessions and a manageable Indian whole-food diet with zero crash starving. Today, my back pain is completely gone and I deadlift 160 kg with ease.',
+    beforeImage: 'https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=800&auto=format&fit=crop',
+    afterImage: 'https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=800&auto=format&fit=crop',
+    quote: 'Iron District didn’t just change my body; it transformed my daily discipline and mental clarity.',
+    trainerName: 'Vikram Rathore',
+    programTaken: '1-on-1 Elite Coaching + Metabolic Shred'
+  },
+  {
+    id: 'tr-2',
+    name: 'Priyanka Bundela',
+    age: 34,
+    occupation: 'Doctor, MLB Medical College Jhansi',
+    duration: '16 Weeks (4 Months)',
+    startWeight: '78.0 kg',
+    endWeight: '64.5 kg',
+    bodyFatLost: '-12.5% Body Fat',
+    muscleGained: '+2.1 kg Lean Muscle',
+    story: 'With demanding hospital shift rotations, I never thought I could consistently stick to a gym routine. Coach Ananya created a time-efficient 45-minute circuit split that fit into my erratic schedule. The supportive and respectful atmosphere at Iron District made it my favorite stress-relief sanctuary.',
+    beforeImage: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=800&auto=format&fit=crop',
+    afterImage: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=800&auto=format&fit=crop',
+    quote: 'The coaching here is 100% science-backed. No gimmicks, just genuine care and consistent results.',
+    trainerName: 'Ananya Sharma',
+    programTaken: 'Metabolic Fat Loss & Conditioning'
+  },
+  {
+    id: 'tr-3',
+    name: 'Amitabh Saxena',
+    age: 24,
+    occupation: 'Civil Services Aspirant',
+    duration: '20 Weeks (5 Months)',
+    startWeight: '61.0 kg (Skinny Fat)',
+    endWeight: '72.5 kg (Dense Muscle)',
+    bodyFatLost: '-6.0% Body Fat',
+    muscleGained: '+11.5 kg Solid Mass',
+    story: 'I struggled with being underweight and lacking confidence throughout college. Joining the Iron District Hypertrophy split under Rohit Sir taught me the secrets of high-protein nutrition, progressive overload, and rest recovery. Gaining 11kg of lean muscle mass changed my entire posture and self-belief.',
+    beforeImage: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop',
+    afterImage: 'https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=800&auto=format&fit=crop',
+    quote: 'The equipment quality at Iron District is on another level compared to standard gyms in UP.',
+    trainerName: 'Rohit Verma',
+    programTaken: 'Hypertrophy & Muscle Building'
+  },
+  {
+    id: 'tr-4',
+    name: 'Rajeev & Neha Agarwal',
+    age: 41,
+    occupation: 'Business Owners, Sadar Bazar Jhansi',
+    duration: '28 Weeks (7 Months)',
+    startWeight: 'Combined -28 kg Loss',
+    endWeight: 'Peak Athletic Fitness',
+    bodyFatLost: 'Combined -24% Body Fat',
+    muscleGained: 'Functional Mobility Restored',
+    story: 'As a couple running our family retail business, fitness had taken a backseat for 15 years. We enrolled in the Pro Athlete plan together. The positive community, clean air-conditioned floors, and motivating coaches made working out our daily bonding ritual. Our stamina is back to what it was in our twenties.',
+    beforeImage: 'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=800&auto=format&fit=crop',
+    afterImage: 'https://images.unsplash.com/photo-1549060279-7e168fcee0c2?q=80&w=800&auto=format&fit=crop',
+    quote: 'Investing in our health at Iron District is the single best decision we made for our family.',
+    trainerName: 'Karan Singh & Ananya Sharma',
+    programTaken: 'Functional Conditioning & Pro Tier'
+  }
+];
