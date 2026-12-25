@@ -141,14 +141,17 @@ export default function App() {
 
           <div className="relative rounded-3xl overflow-hidden aspect-[16/9] select-none bg-[#2D2B27] shadow-2xl">
             <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85" alt="After renovation" className="absolute inset-0 w-full h-full object-cover" />
-            <div className="absolute inset-0 overflow-hidden" style={{ width: `${sliderPos}%` }}>
-              <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80" alt="Before renovation" className="absolute inset-0 w-full h-full object-cover grayscale contrast-90" style={{ width: '100vw', maxWidth: 'none' }} />
-            </div>
-            <div className="absolute top-0 bottom-0 w-0.5 bg-white shadow-lg" style={{ left: `${sliderPos}%` }}>
+            <img
+              src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80"
+              alt="Before renovation"
+              className="absolute inset-0 w-full h-full object-cover grayscale contrast-90 pointer-events-none"
+              style={{ clipPath: `inset(0 ${100 - sliderPos}% 0 0)` }}
+            />
+            <div className="absolute top-0 bottom-0 w-0.5 bg-white shadow-lg pointer-events-none" style={{ left: `${sliderPos}%` }}>
               <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-white text-[#1C1B19] flex items-center justify-center font-bold text-xs shadow-xl">⇄</div>
             </div>
-            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-black/60 text-white text-[10px] font-bold uppercase tracking-wider">Before</span>
-            <span className="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#C3A982] text-[#1C1B19] text-[10px] font-bold uppercase tracking-wider">After</span>
+            <span className="absolute top-3 left-3 sm:top-4 sm:left-4 px-3 py-1 rounded-full bg-black/60 text-white text-[10px] font-bold uppercase tracking-wider pointer-events-none">Before</span>
+            <span className="absolute top-3 right-3 sm:top-4 sm:right-4 px-3 py-1 rounded-full bg-[#C3A982] text-[#1C1B19] text-[10px] font-bold uppercase tracking-wider pointer-events-none">After</span>
             <input
               type="range"
               min={5}
@@ -156,7 +159,7 @@ export default function App() {
               value={sliderPos}
               onChange={(e) => setSliderPos(Number(e.target.value))}
               aria-label="Before and after slider"
-              className="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize"
+              className="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize touch-pan-x"
             />
           </div>
         </div>

@@ -138,6 +138,21 @@ export default function App() {
 
       {/* Listings */}
       <section id="properties" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        {/* Trust Stats Strip */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-12 -mt-6">
+          {[
+            ['₹420 Cr+', 'Property Value Closed'],
+            ['680+', 'Happy Families Settled'],
+            ['100%', 'RERA & Title Verified'],
+            ['4.9 ★', 'Client Advisory Rating'],
+          ].map(([v, l]) => (
+            <div key={l} className="bg-white border border-slate-200 rounded-2xl p-5 text-center shadow-sm">
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#0B1F3A]">{v}</div>
+              <div className="text-xs text-slate-500 font-medium mt-1">{l}</div>
+            </div>
+          ))}
+        </div>
+
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
           <div>
             <p className="text-xs uppercase tracking-widest text-[#D99B26] font-extrabold">Verified Inventory</p>

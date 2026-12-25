@@ -275,6 +275,32 @@ export default function App() {
         </div>
       </section>
 
+      {/* Guest Reviews */}
+      <section className="bg-[#F3EDE0] py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-10">
+            <p className="text-xs uppercase tracking-[0.22em] text-[#B08A40] font-bold mb-2">Guest Voices</p>
+            <h2 className="font-serif text-4xl font-bold">Cherished Stay Reviews</h2>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6">
+            {[
+              { name: 'Raghav & Priya Malhotra', city: 'New Delhi', text: 'The Lotus Poolside Villa felt like a serene private palace. Morning breakfast overlooking the courtyard was unforgettable.' },
+              { name: 'Dr. Sandeep Saxena', city: 'Lucknow', text: 'Hosted our family anniversary weekend here. Rasoi-e-Bundel served the finest Bundeli dishes and the staff remembered every preference.' },
+              { name: 'Anjali Kulkarni', city: 'Mumbai', text: 'Spotless rooms, effortless Orchha heritage day tour, and genuinely warm hospitality from check-in to farewell.' },
+            ].map((rev) => (
+              <div key={rev.name} className="bg-white rounded-3xl p-7 border border-[#E2D9C2] space-y-4">
+                <div className="flex gap-1 text-[#C9A45C]">{[...Array(5)].map((_, i) => <Star key={i} className="w-4 h-4 fill-current" />)}</div>
+                <p className="text-sm italic text-[#3F534F] leading-relaxed">"{rev.text}"</p>
+                <div className="pt-3 border-t border-[#F0EAE0]">
+                  <div className="font-serif text-xl font-bold text-[#0F2421]">{rev.name}</div>
+                  <div className="text-xs text-[#6B7A76]">{rev.city} • Verified Demo Review</div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Contact */}
       <section id="contact" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
         <div className="grid lg:grid-cols-12 rounded-[2rem] overflow-hidden bg-white border border-[#E5DEC9] shadow-lg">
